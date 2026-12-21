@@ -3,9 +3,10 @@ import type { Account, Store } from './types';
 import { defaultAssignmentRule } from './eligibility';
 import { seedDemoActivity } from './demo-activity';
 import { seedParticipantDemo } from './demo-participant';
+import { migrateAcat } from './acat-migration';
 
 export function upgradeDemo(store: Store) {
-  if ((store.demoRevision ?? 0) >= 4) return false;
+  if ((store.demoRevision ?? 0) >= 5) return false;
   const ids = new Set(store.users.map(u => u.id)), emails = new Set(store.users.map(u => u.email));
   for (const user of dummyAccounts as Account[]) {
     if (!ids.has(user.id) && !emails.has(user.email)) store.users.push(structuredClone(user));
@@ -25,6 +26,7 @@ export function upgradeDemo(store: Store) {
   }
   seedDemoActivity(store);
   seedParticipantDemo(store);
-  store.demoRevision = 4;
+  migrateAcat(store);
+  store.demoRevision = 5;
   return true;
 }

@@ -12,7 +12,17 @@ export function storePath() {
 function write(data: Store) {
   const destination = storePath(); mkdirSync(path.dirname(destination), { recursive: true });
   const temporary = `${destination}.${randomUUID()}.tmp`;
-  writeFileSync(temporary, JSON.stringify(data, null, 2), 'utf8'); renameSync(temporary, destination);
+  writeFileSync(temporary, JSON.stringify(data, null, 2), 'utf8');
+  // Windows scanners/editors can briefly hold the destination without allowing rename.
+  // Retry the atomic replacement; never delete the existing data to work around a lock.
+  for (let attempt = 0; ; attempt++) {
+    try { renameSync(temporary, destination); break; }
+    catch (error) {
+      const code = (error as NodeJS.ErrnoException).code;
+      if (process.platform !== 'win32' || !['EPERM', 'EBUSY', 'EACCES'].includes(code ?? '') || attempt >= 7) throw error;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 15 * (attempt + 1));
+    }
+  }
 }
 export function readStore(): Store {
   const destination = storePath();

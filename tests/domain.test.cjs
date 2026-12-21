@@ -25,7 +25,9 @@ test('JSON seed provides two roles and valid hashed demo credentials', () => {
   const token = createToken(user().id); assert.equal(readToken(token).userId, user().id);
 });
 test('assignment limits participant package visibility', () => {
-  assert.equal(r.participantExams(user().id).length, 1);
+  const visible = r.participantExams(user().id);
+  assert.ok(visible.some(p => p.slug === slug));
+  assert.ok(visible.every(p => readStore().packages.find(exam => exam.slug === p.slug).participantIds.includes(user().id)));
   assert.equal(r.participantExams('unknown').length, 0);
   assert.throws(() => r.participantExam('unknown', slug), /tidak ditugaskan/);
 });

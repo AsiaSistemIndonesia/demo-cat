@@ -22,6 +22,7 @@ export function ResultView({
   const scorePercent = (result.score / result.maxScore) * 100;
 
   const details = [
+    ...(result.theta == null ? [] : [{ label: 'Estimasi Kemampuan (θ)', value: result.theta.toFixed(3) }, { label: 'Standard Error', value: result.standardError?.toFixed(3) ?? '—' }, { label: 'Stopping Rule', value: result.stoppingReason ?? '—' }]),
     { label: "Nama Ujian", value: exam.title },
     { label: "Nama Peserta", value: participantName },
     { label: "Waktu Mulai", value: formatDateTime(result.startedAt) },

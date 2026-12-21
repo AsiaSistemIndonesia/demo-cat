@@ -1,4 +1,4 @@
-export type Category = "TWK" | "TIU" | "TKP";
+export type Category = string;
 
 export type ExamStatus = "tersedia" | "belum-dimulai" | "selesai";
 

@@ -794,7 +794,18 @@
       ],
       "mode": "binary",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1795257065166,
+      "updatedAt": 1795257065166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Kebangsaan",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "mudah",
+      "irt": {
+        "a": 1,
+        "b": -1,
+        "c": 0.2
+      }
     },
     {
       "id": "TWK-0002",
@@ -829,7 +840,18 @@
       ],
       "mode": "binary",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1795343465166,
+      "updatedAt": 1795343465166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Kebangsaan",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "sedang",
+      "irt": {
+        "a": 1.2,
+        "b": 0,
+        "c": 0.2
+      }
     },
     {
       "id": "TWK-0003",
@@ -864,7 +886,18 @@
       ],
       "mode": "binary",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1795429865166,
+      "updatedAt": 1795429865166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Kebangsaan",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "sulit",
+      "irt": {
+        "a": 1.4,
+        "b": 1,
+        "c": 0.2
+      }
     },
     {
       "id": "TWK-0004",
@@ -899,7 +932,18 @@
       ],
       "mode": "binary",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1795516265166,
+      "updatedAt": 1795516265166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Kebangsaan",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "mudah",
+      "irt": {
+        "a": 1,
+        "b": -1,
+        "c": 0.2
+      }
     },
     {
       "id": "TWK-0005",
@@ -934,7 +978,18 @@
       ],
       "mode": "binary",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1795602665166,
+      "updatedAt": 1795602665166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Kebangsaan",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "sedang",
+      "irt": {
+        "a": 1.2,
+        "b": 0,
+        "c": 0.2
+      }
     },
     {
       "id": "TIU-0001",
@@ -969,7 +1024,18 @@
       ],
       "mode": "binary",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1795689065166,
+      "updatedAt": 1795689065166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Penalaran",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "sulit",
+      "irt": {
+        "a": 1.4,
+        "b": 1,
+        "c": 0.2
+      }
     },
     {
       "id": "TIU-0002",
@@ -1004,7 +1070,18 @@
       ],
       "mode": "binary",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1795775465166,
+      "updatedAt": 1795775465166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Penalaran",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "mudah",
+      "irt": {
+        "a": 1,
+        "b": -1,
+        "c": 0.2
+      }
     },
     {
       "id": "TIU-0003",
@@ -1039,7 +1116,18 @@
       ],
       "mode": "binary",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1795861865166,
+      "updatedAt": 1795861865166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Penalaran",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "sedang",
+      "irt": {
+        "a": 1.2,
+        "b": 0,
+        "c": 0.2
+      }
     },
     {
       "id": "TIU-0004",
@@ -1074,7 +1162,18 @@
       ],
       "mode": "binary",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1795948265166,
+      "updatedAt": 1795948265166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Penalaran",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "sulit",
+      "irt": {
+        "a": 1.4,
+        "b": 1,
+        "c": 0.2
+      }
     },
     {
       "id": "TIU-0005",
@@ -1109,7 +1208,18 @@
       ],
       "mode": "binary",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1796034665166,
+      "updatedAt": 1796034665166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Penalaran",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "mudah",
+      "irt": {
+        "a": 1,
+        "b": -1,
+        "c": 0.2
+      }
     },
     {
       "id": "TKP-0001",
@@ -1144,7 +1254,13 @@
       ],
       "mode": "weighted",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1796121065166,
+      "updatedAt": 1796121065166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Perilaku Kerja",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "sedang"
     },
     {
       "id": "TKP-0002",
@@ -1179,7 +1295,13 @@
       ],
       "mode": "weighted",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1796207465166,
+      "updatedAt": 1796207465166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Perilaku Kerja",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "sulit"
     },
     {
       "id": "TKP-0003",
@@ -1214,7 +1336,13 @@
       ],
       "mode": "weighted",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1796293865166,
+      "updatedAt": 1796293865166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Perilaku Kerja",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "mudah"
     },
     {
       "id": "TKP-0004",
@@ -1249,7 +1377,13 @@
       ],
       "mode": "weighted",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1796380265166,
+      "updatedAt": 1796380265166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Perilaku Kerja",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "sedang"
     },
     {
       "id": "TKP-0005",
@@ -1284,7 +1418,13 @@
       ],
       "mode": "weighted",
       "status": "aktif",
-      "version": 1
+      "version": 1,
+      "createdAt": 1796466665166,
+      "updatedAt": 1796466665166,
+      "assessmentType": "Uji Kompetensi",
+      "subcategory": "Perilaku Kerja",
+      "classification": "Kompetensi Dasar",
+      "difficulty": "sulit"
     }
   ],
   "packages": [
@@ -1364,7 +1504,25 @@
       "assignmentRule": {
         "ukomId": "UKOM-DEMO-2026",
         "minimumCredit": 100
-      }
+      },
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166,
+      "assessmentType": "Uji Kompetensi",
+      "code": "UJN-1",
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "accessOpensAt": 1767200400000,
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "blueprintId": "PKT-tes-pengangkatan-ahli-pertama"
     },
     {
       "slug": "uji-kompetensi-kenaikan-ahli-muda",
@@ -1432,7 +1590,25 @@
       "assignmentRule": {
         "ukomId": "UKOM-DEMO-MUDA",
         "minimumCredit": 150
-      }
+      },
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166,
+      "assessmentType": "Uji Kompetensi",
+      "code": "UJN-2",
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "accessOpensAt": 1767200400000,
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "blueprintId": "PKT-uji-kompetensi-kenaikan-ahli-muda"
     },
     {
       "slug": "tryout-seleksi-kompetensi-dasar",
@@ -1510,7 +1686,25 @@
       "assignmentRule": {
         "ukomId": "UKOM-DEMO-2026",
         "minimumCredit": 100
-      }
+      },
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166,
+      "assessmentType": "Uji Kompetensi",
+      "code": "UJN-3",
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "accessOpensAt": 1767200400000,
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "blueprintId": "PKT-tryout-seleksi-kompetensi-dasar"
     },
     {
       "slug": "demo-hasil-dan-pengawasan-ukom",
@@ -1585,7 +1779,25 @@
           "name": "TKP",
           "count": 5
         }
-      ]
+      ],
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166,
+      "assessmentType": "Uji Kompetensi",
+      "code": "UJN-4",
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "accessOpensAt": 1767200400000,
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "blueprintId": "PKT-demo-hasil-dan-pengawasan-ukom"
     },
     {
       "slug": "demo-latihan-ukom-saeful-assegaf",
@@ -1645,7 +1857,25 @@
           "name": "TKP",
           "count": 5
         }
-      ]
+      ],
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166,
+      "assessmentType": "Uji Kompetensi",
+      "code": "UJN-5",
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "accessOpensAt": 1767200400000,
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "blueprintId": "PKT-demo-latihan-ukom-saeful-assegaf"
     },
     {
       "slug": "demo-riwayat-ukom-saeful-assegaf",
@@ -1705,7 +1935,209 @@
           "name": "TKP",
           "count": 5
         }
-      ]
+      ],
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166,
+      "assessmentType": "Uji Kompetensi",
+      "code": "UJN-6",
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "accessOpensAt": 1767200400000,
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "blueprintId": "PKT-demo-riwayat-ukom-saeful-assegaf"
+    },
+    {
+      "slug": "demo-asesmen-adaptif",
+      "title": "[DEMO] Asesmen Adaptive 3PL",
+      "level": "Ahli Pertama",
+      "date": "1 Januari 2026",
+      "endDate": "31 Desember 2030",
+      "totalQuestions": 10,
+      "durationMinutes": 90,
+      "passingGrade": 30,
+      "description": "Ujian simulasi kompetensi jabatan fungsional untuk pengangkatan jenjang Ahli Pertama.",
+      "status": "tersedia",
+      "materials": [
+        {
+          "code": "TWK",
+          "name": "TWK",
+          "count": 5
+        },
+        {
+          "code": "TIU",
+          "name": "TIU",
+          "count": 5
+        }
+      ],
+      "startsAt": 1797762665166,
+      "endsAt": 1924966740000,
+      "publication": "published",
+      "questionIds": [
+        "TWK-0001",
+        "TWK-0002",
+        "TWK-0003",
+        "TWK-0004",
+        "TWK-0005",
+        "TIU-0001",
+        "TIU-0002",
+        "TIU-0003",
+        "TIU-0004",
+        "TIU-0005"
+      ],
+      "participantIds": [
+        "PST-1790652560889",
+        "DEMO-PESERTA",
+        "DUMMY-PST-003",
+        "DUMMY-PST-006",
+        "DUMMY-PST-007",
+        "DUMMY-PST-010",
+        "DUMMY-PST-011",
+        "DUMMY-PST-014",
+        "DUMMY-PST-018",
+        "DUMMY-PST-019",
+        "DUMMY-PST-026",
+        "DUMMY-PST-027",
+        "DUMMY-PST-031",
+        "DUMMY-PST-034",
+        "DUMMY-PST-035",
+        "DUMMY-PST-038",
+        "DUMMY-PST-039",
+        "DUMMY-PST-042",
+        "DUMMY-PST-046",
+        "DUMMY-PST-047"
+      ],
+      "shuffle": true,
+      "fullscreen": false,
+      "resultsPublished": true,
+      "assignmentRule": {
+        "ukomId": "UKOM-DEMO-2026",
+        "minimumCredit": 100
+      },
+      "createdAt": 1797849065166,
+      "updatedAt": 1797849065166,
+      "assessmentType": "Uji Kompetensi",
+      "code": "UJN-3PL-DEMO",
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "accessOpensAt": 1797762665166,
+      "adaptive": {
+        "enabled": true,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "blueprintId": "PKT-DEMO-ADAPTIVE",
+      "isDemo": true
+    },
+    {
+      "slug": "demo-ukom-mendatang",
+      "title": "[DEMO] Ukom Periode Mendatang",
+      "level": "Ahli Pertama",
+      "date": "24/12/2026",
+      "endDate": "31 Desember 2030",
+      "totalQuestions": 15,
+      "durationMinutes": 90,
+      "passingGrade": 45,
+      "description": "Ujian simulasi kompetensi jabatan fungsional untuk pengangkatan jenjang Ahli Pertama.",
+      "status": "tersedia",
+      "materials": [
+        {
+          "code": "TWK",
+          "name": "Tes Wawasan Kebangsaan",
+          "count": 5
+        },
+        {
+          "code": "TIU",
+          "name": "Tes Intelegensi Umum",
+          "count": 5
+        },
+        {
+          "code": "TKP",
+          "name": "Tes Karakteristik Pribadi",
+          "count": 5
+        }
+      ],
+      "startsAt": 1798108265166,
+      "endsAt": 1798119065166,
+      "publication": "published",
+      "questionIds": [
+        "TWK-0001",
+        "TWK-0002",
+        "TWK-0003",
+        "TWK-0004",
+        "TWK-0005",
+        "TIU-0001",
+        "TIU-0002",
+        "TIU-0003",
+        "TIU-0004",
+        "TIU-0005",
+        "TKP-0001",
+        "TKP-0002",
+        "TKP-0003",
+        "TKP-0004",
+        "TKP-0005"
+      ],
+      "participantIds": [
+        "PST-1790652560889",
+        "DEMO-PESERTA",
+        "DUMMY-PST-003",
+        "DUMMY-PST-006",
+        "DUMMY-PST-007",
+        "DUMMY-PST-010",
+        "DUMMY-PST-011",
+        "DUMMY-PST-014",
+        "DUMMY-PST-018",
+        "DUMMY-PST-019",
+        "DUMMY-PST-026",
+        "DUMMY-PST-027",
+        "DUMMY-PST-031",
+        "DUMMY-PST-034",
+        "DUMMY-PST-035",
+        "DUMMY-PST-038",
+        "DUMMY-PST-039",
+        "DUMMY-PST-042",
+        "DUMMY-PST-046",
+        "DUMMY-PST-047"
+      ],
+      "shuffle": true,
+      "fullscreen": false,
+      "resultsPublished": true,
+      "assignmentRule": {
+        "ukomId": "UKOM-DEMO-2026",
+        "minimumCredit": 100
+      },
+      "createdAt": 1797849065166,
+      "updatedAt": 1797849065166,
+      "assessmentType": "Uji Kompetensi",
+      "code": "UJN-DEMO-NEXT",
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "accessOpensAt": 1798108265166,
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "blueprintId": "PKT-tes-pengangkatan-ahli-pertama",
+      "isDemo": true
     }
   ],
   "attempts": [
@@ -1824,7 +2256,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -1861,7 +2299,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -1898,7 +2342,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -1935,7 +2385,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -1972,7 +2428,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -2009,7 +2471,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -2046,7 +2514,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -2083,7 +2557,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -2120,7 +2600,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -2157,7 +2643,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -2194,7 +2686,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -2231,7 +2724,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -2268,7 +2762,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -2305,7 +2800,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -2342,7 +2838,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -2397,7 +2894,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-02",
@@ -2514,7 +3018,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -2551,7 +3061,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -2588,7 +3104,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -2625,7 +3147,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -2662,7 +3190,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -2699,7 +3233,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -2736,7 +3276,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -2773,7 +3319,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -2810,7 +3362,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -2847,7 +3405,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -2884,7 +3448,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -2921,7 +3486,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -2958,7 +3524,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -2995,7 +3562,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -3032,7 +3600,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -3089,7 +3658,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-03",
@@ -3206,7 +3782,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -3243,7 +3825,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -3280,7 +3868,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -3317,7 +3911,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -3354,7 +3954,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -3391,7 +3997,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -3428,7 +4040,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -3465,7 +4083,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -3502,7 +4126,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -3539,7 +4169,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -3576,7 +4212,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -3613,7 +4250,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -3650,7 +4288,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -3687,7 +4326,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -3724,7 +4364,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -3781,7 +4422,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-04",
@@ -3898,7 +4546,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -3935,7 +4589,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -3972,7 +4632,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -4009,7 +4675,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -4046,7 +4718,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -4083,7 +4761,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -4120,7 +4804,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -4157,7 +4847,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -4194,7 +4890,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -4231,7 +4933,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -4268,7 +4976,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -4305,7 +5014,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -4342,7 +5052,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -4379,7 +5090,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -4416,7 +5128,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -4471,7 +5184,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-05",
@@ -4588,7 +5308,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -4625,7 +5351,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -4662,7 +5394,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -4699,7 +5437,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -4736,7 +5480,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -4773,7 +5523,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -4810,7 +5566,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -4847,7 +5609,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -4884,7 +5652,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -4921,7 +5695,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -4958,7 +5738,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -4995,7 +5776,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -5032,7 +5814,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -5069,7 +5852,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -5106,7 +5890,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -5163,7 +5948,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-06",
@@ -5280,7 +6072,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -5317,7 +6115,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -5354,7 +6158,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -5391,7 +6201,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -5428,7 +6244,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -5465,7 +6287,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -5502,7 +6330,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -5539,7 +6373,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -5576,7 +6416,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -5613,7 +6459,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -5650,7 +6502,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -5687,7 +6540,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -5724,7 +6578,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -5761,7 +6616,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -5798,7 +6654,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -5855,7 +6712,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-07",
@@ -5972,7 +6836,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -6009,7 +6879,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -6046,7 +6922,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -6083,7 +6965,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -6120,7 +7008,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -6157,7 +7051,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -6194,7 +7094,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -6231,7 +7137,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -6268,7 +7180,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -6305,7 +7223,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -6342,7 +7266,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -6379,7 +7304,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -6416,7 +7342,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -6453,7 +7380,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -6490,7 +7418,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -6545,7 +7474,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-08",
@@ -6662,7 +7598,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -6699,7 +7641,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -6736,7 +7684,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -6773,7 +7727,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -6810,7 +7770,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -6847,7 +7813,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -6884,7 +7856,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -6921,7 +7899,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -6958,7 +7942,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -6995,7 +7985,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -7032,7 +8028,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -7069,7 +8066,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -7106,7 +8104,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -7143,7 +8142,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -7180,7 +8180,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -7237,7 +8238,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-09",
@@ -7354,7 +8362,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -7391,7 +8405,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -7428,7 +8448,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -7465,7 +8491,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -7502,7 +8534,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -7539,7 +8577,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -7576,7 +8620,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -7613,7 +8663,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -7650,7 +8706,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -7687,7 +8749,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -7724,7 +8792,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -7761,7 +8830,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -7798,7 +8868,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -7835,7 +8906,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -7872,7 +8944,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -7929,7 +9002,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-10",
@@ -8046,7 +9126,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -8083,7 +9169,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -8120,7 +9212,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -8157,7 +9255,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -8194,7 +9298,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -8231,7 +9341,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -8268,7 +9384,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -8305,7 +9427,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -8342,7 +9470,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -8379,7 +9513,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -8416,7 +9556,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -8453,7 +9594,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -8490,7 +9632,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -8527,7 +9670,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -8564,7 +9708,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -8619,7 +9764,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-11",
@@ -8736,7 +9888,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -8773,7 +9931,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -8810,7 +9974,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -8847,7 +10017,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -8884,7 +10060,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -8921,7 +10103,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -8958,7 +10146,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -8995,7 +10189,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -9032,7 +10232,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -9069,7 +10275,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -9106,7 +10318,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -9143,7 +10356,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -9180,7 +10394,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -9217,7 +10432,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -9254,7 +10470,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -9311,7 +10528,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-12",
@@ -9428,7 +10652,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -9465,7 +10695,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -9502,7 +10738,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -9539,7 +10781,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -9576,7 +10824,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -9613,7 +10867,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -9650,7 +10910,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -9687,7 +10953,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -9724,7 +10996,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -9761,7 +11039,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -9798,7 +11082,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -9835,7 +11120,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -9872,7 +11158,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -9909,7 +11196,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -9946,7 +11234,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -10003,7 +11292,14 @@
       },
       "lease": "demo-read-only",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     },
     {
       "id": "DEMO-ACTIVITY-13",
@@ -10120,7 +11416,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -10157,7 +11459,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -10194,7 +11502,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -10231,7 +11545,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -10268,7 +11588,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -10305,7 +11631,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -10342,7 +11674,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -10379,7 +11717,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -10416,7 +11760,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -10453,7 +11803,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -10490,7 +11846,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -10527,7 +11884,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -10564,7 +11922,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -10601,7 +11960,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -10638,7 +11998,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -10775,7 +12136,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -10812,7 +12179,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -10849,7 +12222,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -10886,7 +12265,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -10923,7 +12308,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -10960,7 +12351,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -10997,7 +12394,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -11034,7 +12437,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -11071,7 +12480,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -11108,7 +12523,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -11145,7 +12566,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -11182,7 +12604,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -11219,7 +12642,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -11256,7 +12680,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -11293,7 +12718,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -11432,7 +12858,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -11469,7 +12901,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -11506,7 +12944,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -11543,7 +12987,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -11580,7 +13030,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -11617,7 +13073,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -11654,7 +13116,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -11691,7 +13159,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -11728,7 +13202,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -11765,7 +13245,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -11802,7 +13288,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -11839,7 +13326,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -11876,7 +13364,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -11913,7 +13402,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -11950,7 +13440,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -12092,7 +13583,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -12129,7 +13626,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -12166,7 +13669,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -12203,7 +13712,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -12240,7 +13755,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -12277,7 +13798,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -12314,7 +13841,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -12351,7 +13884,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -12388,7 +13927,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -12425,7 +13970,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -12462,7 +14013,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -12499,7 +14051,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -12536,7 +14089,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -12573,7 +14127,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -12610,7 +14165,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "version": 1,
-          "status": "aktif"
+          "status": "aktif",
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -12737,7 +14293,13 @@
           "bankNumber": 1,
           "mode": "binary",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0002",
@@ -12774,7 +14336,13 @@
           "bankNumber": 2,
           "mode": "binary",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0003",
@@ -12811,7 +14379,13 @@
           "bankNumber": 3,
           "mode": "binary",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0004",
@@ -12848,7 +14422,13 @@
           "bankNumber": 4,
           "mode": "binary",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TWK-0005",
@@ -12885,7 +14465,13 @@
           "bankNumber": 5,
           "mode": "binary",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0001",
@@ -12922,7 +14508,13 @@
           "bankNumber": 6,
           "mode": "binary",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0002",
@@ -12959,7 +14551,13 @@
           "bankNumber": 7,
           "mode": "binary",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0003",
@@ -12996,7 +14594,13 @@
           "bankNumber": 8,
           "mode": "binary",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0004",
@@ -13033,7 +14637,13 @@
           "bankNumber": 9,
           "mode": "binary",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          }
         },
         {
           "id": "TIU-0005",
@@ -13070,7 +14680,13 @@
           "bankNumber": 10,
           "mode": "binary",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          }
         },
         {
           "id": "TKP-0001",
@@ -13107,7 +14723,8 @@
           "bankNumber": 11,
           "mode": "weighted",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0002",
@@ -13144,7 +14761,8 @@
           "bankNumber": 12,
           "mode": "weighted",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "sulit"
         },
         {
           "id": "TKP-0003",
@@ -13181,7 +14799,8 @@
           "bankNumber": 13,
           "mode": "weighted",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "mudah"
         },
         {
           "id": "TKP-0004",
@@ -13218,7 +14837,8 @@
           "bankNumber": 14,
           "mode": "weighted",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "sedang"
         },
         {
           "id": "TKP-0005",
@@ -13255,7 +14875,8 @@
           "bankNumber": 15,
           "mode": "weighted",
           "status": "aktif",
-          "version": 1
+          "version": 1,
+          "difficulty": "sulit"
         }
       ],
       "answers": {
@@ -13310,7 +14931,1202 @@
       },
       "lease": "demo-history",
       "leaseUntil": 0,
-      "isDemo": true
+      "isDemo": true,
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
+    },
+    {
+      "id": "DEMO-IRT-RESULT",
+      "userId": "DUMMY-PST-003",
+      "slug": "demo-asesmen-adaptif",
+      "exam": {
+        "slug": "demo-asesmen-adaptif",
+        "title": "[DEMO] Asesmen Adaptive 3PL",
+        "level": "Ahli Pertama",
+        "date": "1 Januari 2026",
+        "endDate": "31 Desember 2030",
+        "totalQuestions": 10,
+        "durationMinutes": 90,
+        "passingGrade": 30,
+        "description": "Ujian simulasi kompetensi jabatan fungsional untuk pengangkatan jenjang Ahli Pertama.",
+        "status": "tersedia",
+        "materials": [
+          {
+            "code": "TWK",
+            "name": "TWK",
+            "count": 5
+          },
+          {
+            "code": "TIU",
+            "name": "TIU",
+            "count": 5
+          }
+        ],
+        "startsAt": 1797762665166,
+        "endsAt": 1924966740000,
+        "publication": "published",
+        "questionIds": [
+          "TWK-0001",
+          "TWK-0002",
+          "TWK-0003",
+          "TWK-0004",
+          "TWK-0005",
+          "TIU-0001",
+          "TIU-0002",
+          "TIU-0003",
+          "TIU-0004",
+          "TIU-0005"
+        ],
+        "participantIds": [
+          "PST-1790652560889",
+          "DEMO-PESERTA",
+          "DUMMY-PST-003",
+          "DUMMY-PST-006",
+          "DUMMY-PST-007",
+          "DUMMY-PST-010",
+          "DUMMY-PST-011",
+          "DUMMY-PST-014",
+          "DUMMY-PST-018",
+          "DUMMY-PST-019",
+          "DUMMY-PST-026",
+          "DUMMY-PST-027",
+          "DUMMY-PST-031",
+          "DUMMY-PST-034",
+          "DUMMY-PST-035",
+          "DUMMY-PST-038",
+          "DUMMY-PST-039",
+          "DUMMY-PST-042",
+          "DUMMY-PST-046",
+          "DUMMY-PST-047"
+        ],
+        "shuffle": true,
+        "fullscreen": false,
+        "resultsPublished": true,
+        "assignmentRule": {
+          "ukomId": "UKOM-DEMO-2026",
+          "minimumCredit": 100
+        },
+        "createdAt": 1797849065166,
+        "updatedAt": 1797849065166,
+        "assessmentType": "Uji Kompetensi",
+        "code": "UJN-3PL-DEMO",
+        "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+        "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+        "accessOpensAt": 1797762665166,
+        "adaptive": {
+          "enabled": true,
+          "model": "3PL",
+          "selection": "mfi",
+          "initialTheta": 0,
+          "minQuestions": 5,
+          "maxQuestions": 10,
+          "stopping": "length",
+          "targetSE": 0.4
+        },
+        "blueprintId": "PKT-DEMO-ADAPTIVE",
+        "isDemo": true
+      },
+      "questions": [
+        {
+          "id": "TWK-0002",
+          "category": "TWK",
+          "text": "Semboyan \"Bhinneka Tunggal Ika\" yang tercantum pada lambang negara Garuda Pancasila berasal dari kitab…",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Sutasoma karya Mpu Tantular",
+              "score": 5
+            },
+            {
+              "id": "o2",
+              "text": "Negarakertagama karya Mpu Prapanca",
+              "score": 0
+            },
+            {
+              "id": "o3",
+              "text": "Arjunawiwaha karya Mpu Kanwa",
+              "score": 0
+            },
+            {
+              "id": "o4",
+              "text": "Pararaton",
+              "score": 0
+            },
+            {
+              "id": "o5",
+              "text": "Bharatayudha karya Mpu Sedah",
+              "score": 0
+            }
+          ],
+          "mode": "binary",
+          "status": "aktif",
+          "version": 1,
+          "createdAt": 1795343465166,
+          "updatedAt": 1795343465166,
+          "assessmentType": "Uji Kompetensi",
+          "subcategory": "Kebangsaan",
+          "classification": "Kompetensi Dasar",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          },
+          "key": "TWK-0002",
+          "bankNumber": 2
+        },
+        {
+          "id": "TWK-0005",
+          "category": "TWK",
+          "text": "Peristiwa Sumpah Pemuda yang menegaskan satu tanah air, satu bangsa, dan satu bahasa persatuan terjadi pada tahun…",
+          "options": [
+            {
+              "id": "o1",
+              "text": "1908",
+              "score": 0
+            },
+            {
+              "id": "o2",
+              "text": "1926",
+              "score": 0
+            },
+            {
+              "id": "o3",
+              "text": "1928",
+              "score": 5
+            },
+            {
+              "id": "o4",
+              "text": "1930",
+              "score": 0
+            },
+            {
+              "id": "o5",
+              "text": "1945",
+              "score": 0
+            }
+          ],
+          "mode": "binary",
+          "status": "aktif",
+          "version": 1,
+          "createdAt": 1795602665166,
+          "updatedAt": 1795602665166,
+          "assessmentType": "Uji Kompetensi",
+          "subcategory": "Kebangsaan",
+          "classification": "Kompetensi Dasar",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          },
+          "key": "TWK-0005",
+          "bankNumber": 5
+        },
+        {
+          "id": "TIU-0003",
+          "category": "TIU",
+          "text": "DOKTER : RUMAH SAKIT = GURU : …",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Sekolah",
+              "score": 5
+            },
+            {
+              "id": "o2",
+              "text": "Murid",
+              "score": 0
+            },
+            {
+              "id": "o3",
+              "text": "Buku",
+              "score": 0
+            },
+            {
+              "id": "o4",
+              "text": "Kapur",
+              "score": 0
+            },
+            {
+              "id": "o5",
+              "text": "Pelajaran",
+              "score": 0
+            }
+          ],
+          "mode": "binary",
+          "status": "aktif",
+          "version": 1,
+          "createdAt": 1795861865166,
+          "updatedAt": 1795861865166,
+          "assessmentType": "Uji Kompetensi",
+          "subcategory": "Penalaran",
+          "classification": "Kompetensi Dasar",
+          "difficulty": "sedang",
+          "irt": {
+            "a": 1.2,
+            "b": 0,
+            "c": 0.2
+          },
+          "key": "TIU-0003",
+          "bankNumber": 8
+        },
+        {
+          "id": "TWK-0003",
+          "category": "TWK",
+          "text": "Berdasarkan UUD NRI Tahun 1945, lembaga negara yang berwenang mengubah dan menetapkan Undang-Undang Dasar adalah…",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Majelis Permusyawaratan Rakyat",
+              "score": 5
+            },
+            {
+              "id": "o2",
+              "text": "Dewan Perwakilan Rakyat",
+              "score": 0
+            },
+            {
+              "id": "o3",
+              "text": "Presiden bersama DPR",
+              "score": 0
+            },
+            {
+              "id": "o4",
+              "text": "Mahkamah Konstitusi",
+              "score": 0
+            },
+            {
+              "id": "o5",
+              "text": "Dewan Perwakilan Daerah",
+              "score": 0
+            }
+          ],
+          "mode": "binary",
+          "status": "aktif",
+          "version": 1,
+          "createdAt": 1795429865166,
+          "updatedAt": 1795429865166,
+          "assessmentType": "Uji Kompetensi",
+          "subcategory": "Kebangsaan",
+          "classification": "Kompetensi Dasar",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          },
+          "key": "TWK-0003",
+          "bankNumber": 3
+        },
+        {
+          "id": "TIU-0001",
+          "category": "TIU",
+          "text": "Tentukan bilangan berikutnya dari deret berikut: 2, 6, 12, 20, 30, …",
+          "options": [
+            {
+              "id": "o1",
+              "text": "40",
+              "score": 0
+            },
+            {
+              "id": "o2",
+              "text": "42",
+              "score": 5
+            },
+            {
+              "id": "o3",
+              "text": "44",
+              "score": 0
+            },
+            {
+              "id": "o4",
+              "text": "36",
+              "score": 0
+            },
+            {
+              "id": "o5",
+              "text": "48",
+              "score": 0
+            }
+          ],
+          "mode": "binary",
+          "status": "aktif",
+          "version": 1,
+          "createdAt": 1795689065166,
+          "updatedAt": 1795689065166,
+          "assessmentType": "Uji Kompetensi",
+          "subcategory": "Penalaran",
+          "classification": "Kompetensi Dasar",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          },
+          "key": "TIU-0001",
+          "bankNumber": 6
+        },
+        {
+          "id": "TIU-0004",
+          "category": "TIU",
+          "text": "Suatu pekerjaan dapat diselesaikan oleh 6 orang dalam 12 hari. Jika pekerjaan tersebut dikerjakan oleh 9 orang dengan kemampuan yang sama, waktu yang dibutuhkan adalah…",
+          "options": [
+            {
+              "id": "o1",
+              "text": "6 hari",
+              "score": 0
+            },
+            {
+              "id": "o2",
+              "text": "8 hari",
+              "score": 5
+            },
+            {
+              "id": "o3",
+              "text": "9 hari",
+              "score": 0
+            },
+            {
+              "id": "o4",
+              "text": "10 hari",
+              "score": 0
+            },
+            {
+              "id": "o5",
+              "text": "18 hari",
+              "score": 0
+            }
+          ],
+          "mode": "binary",
+          "status": "aktif",
+          "version": 1,
+          "createdAt": 1795948265166,
+          "updatedAt": 1795948265166,
+          "assessmentType": "Uji Kompetensi",
+          "subcategory": "Penalaran",
+          "classification": "Kompetensi Dasar",
+          "difficulty": "sulit",
+          "irt": {
+            "a": 1.4,
+            "b": 1,
+            "c": 0.2
+          },
+          "key": "TIU-0004",
+          "bankNumber": 9
+        },
+        {
+          "id": "TWK-0001",
+          "category": "TWK",
+          "text": "Pancasila sebagai dasar negara Republik Indonesia secara resmi disahkan oleh PPKI pada tanggal…",
+          "options": [
+            {
+              "id": "o1",
+              "text": "1 Juni 1945",
+              "score": 0
+            },
+            {
+              "id": "o2",
+              "text": "22 Juni 1945",
+              "score": 0
+            },
+            {
+              "id": "o3",
+              "text": "17 Agustus 1945",
+              "score": 0
+            },
+            {
+              "id": "o4",
+              "text": "18 Agustus 1945",
+              "score": 5
+            },
+            {
+              "id": "o5",
+              "text": "29 Mei 1945",
+              "score": 0
+            }
+          ],
+          "mode": "binary",
+          "status": "aktif",
+          "version": 1,
+          "createdAt": 1795257065166,
+          "updatedAt": 1795257065166,
+          "assessmentType": "Uji Kompetensi",
+          "subcategory": "Kebangsaan",
+          "classification": "Kompetensi Dasar",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          },
+          "key": "TWK-0001",
+          "bankNumber": 1
+        },
+        {
+          "id": "TWK-0004",
+          "category": "TWK",
+          "text": "Sikap yang paling mencerminkan pengamalan sila ketiga Pancasila dalam lingkungan kerja instansi pemerintah adalah…",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Menjalankan ibadah sesuai keyakinan masing-masing",
+              "score": 0
+            },
+            {
+              "id": "o2",
+              "text": "Memberikan bantuan kepada pegawai yang kurang mampu",
+              "score": 0
+            },
+            {
+              "id": "o3",
+              "text": "Mengutamakan kepentingan organisasi dan persatuan di atas kepentingan pribadi atau golongan",
+              "score": 5
+            },
+            {
+              "id": "o4",
+              "text": "Mengambil keputusan berdasarkan suara terbanyak",
+              "score": 0
+            },
+            {
+              "id": "o5",
+              "text": "Menghormati hak asasi setiap pegawai",
+              "score": 0
+            }
+          ],
+          "mode": "binary",
+          "status": "aktif",
+          "version": 1,
+          "createdAt": 1795516265166,
+          "updatedAt": 1795516265166,
+          "assessmentType": "Uji Kompetensi",
+          "subcategory": "Kebangsaan",
+          "classification": "Kompetensi Dasar",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          },
+          "key": "TWK-0004",
+          "bankNumber": 4
+        },
+        {
+          "id": "TIU-0002",
+          "category": "TIU",
+          "text": "Semua ASN wajib menjaga integritas. Sebagian pegawai di kantor X adalah ASN. Kesimpulan yang paling tepat adalah…",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Sebagian pegawai di kantor X wajib menjaga integritas",
+              "score": 5
+            },
+            {
+              "id": "o2",
+              "text": "Semua pegawai di kantor X wajib menjaga integritas",
+              "score": 0
+            },
+            {
+              "id": "o3",
+              "text": "Semua pegawai di kantor X adalah ASN",
+              "score": 0
+            },
+            {
+              "id": "o4",
+              "text": "Tidak ada pegawai di kantor X yang wajib menjaga integritas",
+              "score": 0
+            },
+            {
+              "id": "o5",
+              "text": "Pegawai yang menjaga integritas pasti ASN",
+              "score": 0
+            }
+          ],
+          "mode": "binary",
+          "status": "aktif",
+          "version": 1,
+          "createdAt": 1795775465166,
+          "updatedAt": 1795775465166,
+          "assessmentType": "Uji Kompetensi",
+          "subcategory": "Penalaran",
+          "classification": "Kompetensi Dasar",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          },
+          "key": "TIU-0002",
+          "bankNumber": 7
+        },
+        {
+          "id": "TIU-0005",
+          "category": "TIU",
+          "text": "Sinonim dari kata KONKLUSI adalah…",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Kesimpulan",
+              "score": 5
+            },
+            {
+              "id": "o2",
+              "text": "Pendahuluan",
+              "score": 0
+            },
+            {
+              "id": "o3",
+              "text": "Gagasan",
+              "score": 0
+            },
+            {
+              "id": "o4",
+              "text": "Perdebatan",
+              "score": 0
+            },
+            {
+              "id": "o5",
+              "text": "Pertanyaan",
+              "score": 0
+            }
+          ],
+          "mode": "binary",
+          "status": "aktif",
+          "version": 1,
+          "createdAt": 1796034665166,
+          "updatedAt": 1796034665166,
+          "assessmentType": "Uji Kompetensi",
+          "subcategory": "Penalaran",
+          "classification": "Kompetensi Dasar",
+          "difficulty": "mudah",
+          "irt": {
+            "a": 1,
+            "b": -1,
+            "c": 0.2
+          },
+          "key": "TIU-0005",
+          "bankNumber": 10
+        }
+      ],
+      "answers": {
+        "TWK-0002": "o2",
+        "TWK-0005": "o3",
+        "TIU-0003": "o1",
+        "TWK-0003": "o1",
+        "TIU-0001": "o1",
+        "TIU-0004": "o2",
+        "TWK-0001": "o4",
+        "TWK-0004": "o3",
+        "TIU-0002": "o2",
+        "TIU-0005": "o1"
+      },
+      "startedAt": 1797841865166,
+      "deadline": 1797847265166,
+      "lastSeen": 1797845465166,
+      "status": "finished",
+      "result": {
+        "slug": "demo-asesmen-adaptif",
+        "score": 35,
+        "maxScore": 50,
+        "correct": 7,
+        "partial": 0,
+        "wrong": 3,
+        "unanswered": 0,
+        "total": 10,
+        "passingGrade": 30,
+        "passed": true,
+        "startedAt": 1797841865166,
+        "finishedAt": 1797845465166,
+        "categoryScores": [
+          {
+            "code": "TWK",
+            "score": 20,
+            "max": 25
+          },
+          {
+            "code": "TIU",
+            "score": 15,
+            "max": 25
+          }
+        ],
+        "theta": 0.25862552552818324,
+        "standardError": 0.6579708356912516,
+        "stoppingReason": "Maksimum soal"
+      },
+      "lease": "demo-result",
+      "leaseUntil": 0,
+      "isDemo": true,
+      "responseHistory": [
+        {
+          "questionKey": "TWK-0002",
+          "optionId": "o2",
+          "answeredAt": 1797842045166,
+          "theta": -0.4660205700659359,
+          "se": 0.8842237302652437
+        },
+        {
+          "questionKey": "TWK-0005",
+          "optionId": "o3",
+          "answeredAt": 1797842225166,
+          "theta": -0.18245301452927185,
+          "se": 0.8588988246999438
+        },
+        {
+          "questionKey": "TIU-0003",
+          "optionId": "o1",
+          "answeredAt": 1797842405166,
+          "theta": 0.07026989414189858,
+          "se": 0.8193086412180468
+        },
+        {
+          "questionKey": "TWK-0003",
+          "optionId": "o1",
+          "answeredAt": 1797842585166,
+          "theta": 0.3526247834776479,
+          "se": 0.8150715565069039
+        },
+        {
+          "questionKey": "TIU-0001",
+          "optionId": "o1",
+          "answeredAt": 1797842765166,
+          "theta": 0.11414554884338825,
+          "se": 0.7609766238669813
+        },
+        {
+          "questionKey": "TIU-0004",
+          "optionId": "o2",
+          "answeredAt": 1797842945166,
+          "theta": 0.3579933336633539,
+          "se": 0.7415140093659113
+        },
+        {
+          "questionKey": "TWK-0001",
+          "optionId": "o4",
+          "answeredAt": 1797843125166,
+          "theta": 0.44824169494268945,
+          "se": 0.7041163995694626
+        },
+        {
+          "questionKey": "TWK-0004",
+          "optionId": "o3",
+          "answeredAt": 1797843305166,
+          "theta": 0.5246534219630965,
+          "se": 0.6749505295227234
+        },
+        {
+          "questionKey": "TIU-0002",
+          "optionId": "o2",
+          "answeredAt": 1797843485166,
+          "theta": 0.1730147356728918,
+          "se": 0.6872522941372994
+        },
+        {
+          "questionKey": "TIU-0005",
+          "optionId": "o1",
+          "answeredAt": 1797843665166,
+          "theta": 0.25862552552818324,
+          "se": 0.6579708356912516
+        }
+      ],
+      "adaptiveState": {
+        "pool": [
+          {
+            "id": "TWK-0001",
+            "category": "TWK",
+            "text": "Pancasila sebagai dasar negara Republik Indonesia secara resmi disahkan oleh PPKI pada tanggal…",
+            "options": [
+              {
+                "id": "o1",
+                "text": "1 Juni 1945",
+                "score": 0
+              },
+              {
+                "id": "o2",
+                "text": "22 Juni 1945",
+                "score": 0
+              },
+              {
+                "id": "o3",
+                "text": "17 Agustus 1945",
+                "score": 0
+              },
+              {
+                "id": "o4",
+                "text": "18 Agustus 1945",
+                "score": 5
+              },
+              {
+                "id": "o5",
+                "text": "29 Mei 1945",
+                "score": 0
+              }
+            ],
+            "mode": "binary",
+            "status": "aktif",
+            "version": 1,
+            "createdAt": 1795257065166,
+            "updatedAt": 1795257065166,
+            "assessmentType": "Uji Kompetensi",
+            "subcategory": "Kebangsaan",
+            "classification": "Kompetensi Dasar",
+            "difficulty": "mudah",
+            "irt": {
+              "a": 1,
+              "b": -1,
+              "c": 0.2
+            },
+            "key": "TWK-0001",
+            "bankNumber": 1
+          },
+          {
+            "id": "TWK-0002",
+            "category": "TWK",
+            "text": "Semboyan \"Bhinneka Tunggal Ika\" yang tercantum pada lambang negara Garuda Pancasila berasal dari kitab…",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Sutasoma karya Mpu Tantular",
+                "score": 5
+              },
+              {
+                "id": "o2",
+                "text": "Negarakertagama karya Mpu Prapanca",
+                "score": 0
+              },
+              {
+                "id": "o3",
+                "text": "Arjunawiwaha karya Mpu Kanwa",
+                "score": 0
+              },
+              {
+                "id": "o4",
+                "text": "Pararaton",
+                "score": 0
+              },
+              {
+                "id": "o5",
+                "text": "Bharatayudha karya Mpu Sedah",
+                "score": 0
+              }
+            ],
+            "mode": "binary",
+            "status": "aktif",
+            "version": 1,
+            "createdAt": 1795343465166,
+            "updatedAt": 1795343465166,
+            "assessmentType": "Uji Kompetensi",
+            "subcategory": "Kebangsaan",
+            "classification": "Kompetensi Dasar",
+            "difficulty": "sedang",
+            "irt": {
+              "a": 1.2,
+              "b": 0,
+              "c": 0.2
+            },
+            "key": "TWK-0002",
+            "bankNumber": 2
+          },
+          {
+            "id": "TWK-0003",
+            "category": "TWK",
+            "text": "Berdasarkan UUD NRI Tahun 1945, lembaga negara yang berwenang mengubah dan menetapkan Undang-Undang Dasar adalah…",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Majelis Permusyawaratan Rakyat",
+                "score": 5
+              },
+              {
+                "id": "o2",
+                "text": "Dewan Perwakilan Rakyat",
+                "score": 0
+              },
+              {
+                "id": "o3",
+                "text": "Presiden bersama DPR",
+                "score": 0
+              },
+              {
+                "id": "o4",
+                "text": "Mahkamah Konstitusi",
+                "score": 0
+              },
+              {
+                "id": "o5",
+                "text": "Dewan Perwakilan Daerah",
+                "score": 0
+              }
+            ],
+            "mode": "binary",
+            "status": "aktif",
+            "version": 1,
+            "createdAt": 1795429865166,
+            "updatedAt": 1795429865166,
+            "assessmentType": "Uji Kompetensi",
+            "subcategory": "Kebangsaan",
+            "classification": "Kompetensi Dasar",
+            "difficulty": "sulit",
+            "irt": {
+              "a": 1.4,
+              "b": 1,
+              "c": 0.2
+            },
+            "key": "TWK-0003",
+            "bankNumber": 3
+          },
+          {
+            "id": "TWK-0004",
+            "category": "TWK",
+            "text": "Sikap yang paling mencerminkan pengamalan sila ketiga Pancasila dalam lingkungan kerja instansi pemerintah adalah…",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Menjalankan ibadah sesuai keyakinan masing-masing",
+                "score": 0
+              },
+              {
+                "id": "o2",
+                "text": "Memberikan bantuan kepada pegawai yang kurang mampu",
+                "score": 0
+              },
+              {
+                "id": "o3",
+                "text": "Mengutamakan kepentingan organisasi dan persatuan di atas kepentingan pribadi atau golongan",
+                "score": 5
+              },
+              {
+                "id": "o4",
+                "text": "Mengambil keputusan berdasarkan suara terbanyak",
+                "score": 0
+              },
+              {
+                "id": "o5",
+                "text": "Menghormati hak asasi setiap pegawai",
+                "score": 0
+              }
+            ],
+            "mode": "binary",
+            "status": "aktif",
+            "version": 1,
+            "createdAt": 1795516265166,
+            "updatedAt": 1795516265166,
+            "assessmentType": "Uji Kompetensi",
+            "subcategory": "Kebangsaan",
+            "classification": "Kompetensi Dasar",
+            "difficulty": "mudah",
+            "irt": {
+              "a": 1,
+              "b": -1,
+              "c": 0.2
+            },
+            "key": "TWK-0004",
+            "bankNumber": 4
+          },
+          {
+            "id": "TWK-0005",
+            "category": "TWK",
+            "text": "Peristiwa Sumpah Pemuda yang menegaskan satu tanah air, satu bangsa, dan satu bahasa persatuan terjadi pada tahun…",
+            "options": [
+              {
+                "id": "o1",
+                "text": "1908",
+                "score": 0
+              },
+              {
+                "id": "o2",
+                "text": "1926",
+                "score": 0
+              },
+              {
+                "id": "o3",
+                "text": "1928",
+                "score": 5
+              },
+              {
+                "id": "o4",
+                "text": "1930",
+                "score": 0
+              },
+              {
+                "id": "o5",
+                "text": "1945",
+                "score": 0
+              }
+            ],
+            "mode": "binary",
+            "status": "aktif",
+            "version": 1,
+            "createdAt": 1795602665166,
+            "updatedAt": 1795602665166,
+            "assessmentType": "Uji Kompetensi",
+            "subcategory": "Kebangsaan",
+            "classification": "Kompetensi Dasar",
+            "difficulty": "sedang",
+            "irt": {
+              "a": 1.2,
+              "b": 0,
+              "c": 0.2
+            },
+            "key": "TWK-0005",
+            "bankNumber": 5
+          },
+          {
+            "id": "TIU-0001",
+            "category": "TIU",
+            "text": "Tentukan bilangan berikutnya dari deret berikut: 2, 6, 12, 20, 30, …",
+            "options": [
+              {
+                "id": "o1",
+                "text": "40",
+                "score": 0
+              },
+              {
+                "id": "o2",
+                "text": "42",
+                "score": 5
+              },
+              {
+                "id": "o3",
+                "text": "44",
+                "score": 0
+              },
+              {
+                "id": "o4",
+                "text": "36",
+                "score": 0
+              },
+              {
+                "id": "o5",
+                "text": "48",
+                "score": 0
+              }
+            ],
+            "mode": "binary",
+            "status": "aktif",
+            "version": 1,
+            "createdAt": 1795689065166,
+            "updatedAt": 1795689065166,
+            "assessmentType": "Uji Kompetensi",
+            "subcategory": "Penalaran",
+            "classification": "Kompetensi Dasar",
+            "difficulty": "sulit",
+            "irt": {
+              "a": 1.4,
+              "b": 1,
+              "c": 0.2
+            },
+            "key": "TIU-0001",
+            "bankNumber": 6
+          },
+          {
+            "id": "TIU-0002",
+            "category": "TIU",
+            "text": "Semua ASN wajib menjaga integritas. Sebagian pegawai di kantor X adalah ASN. Kesimpulan yang paling tepat adalah…",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Sebagian pegawai di kantor X wajib menjaga integritas",
+                "score": 5
+              },
+              {
+                "id": "o2",
+                "text": "Semua pegawai di kantor X wajib menjaga integritas",
+                "score": 0
+              },
+              {
+                "id": "o3",
+                "text": "Semua pegawai di kantor X adalah ASN",
+                "score": 0
+              },
+              {
+                "id": "o4",
+                "text": "Tidak ada pegawai di kantor X yang wajib menjaga integritas",
+                "score": 0
+              },
+              {
+                "id": "o5",
+                "text": "Pegawai yang menjaga integritas pasti ASN",
+                "score": 0
+              }
+            ],
+            "mode": "binary",
+            "status": "aktif",
+            "version": 1,
+            "createdAt": 1795775465166,
+            "updatedAt": 1795775465166,
+            "assessmentType": "Uji Kompetensi",
+            "subcategory": "Penalaran",
+            "classification": "Kompetensi Dasar",
+            "difficulty": "mudah",
+            "irt": {
+              "a": 1,
+              "b": -1,
+              "c": 0.2
+            },
+            "key": "TIU-0002",
+            "bankNumber": 7
+          },
+          {
+            "id": "TIU-0003",
+            "category": "TIU",
+            "text": "DOKTER : RUMAH SAKIT = GURU : …",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Sekolah",
+                "score": 5
+              },
+              {
+                "id": "o2",
+                "text": "Murid",
+                "score": 0
+              },
+              {
+                "id": "o3",
+                "text": "Buku",
+                "score": 0
+              },
+              {
+                "id": "o4",
+                "text": "Kapur",
+                "score": 0
+              },
+              {
+                "id": "o5",
+                "text": "Pelajaran",
+                "score": 0
+              }
+            ],
+            "mode": "binary",
+            "status": "aktif",
+            "version": 1,
+            "createdAt": 1795861865166,
+            "updatedAt": 1795861865166,
+            "assessmentType": "Uji Kompetensi",
+            "subcategory": "Penalaran",
+            "classification": "Kompetensi Dasar",
+            "difficulty": "sedang",
+            "irt": {
+              "a": 1.2,
+              "b": 0,
+              "c": 0.2
+            },
+            "key": "TIU-0003",
+            "bankNumber": 8
+          },
+          {
+            "id": "TIU-0004",
+            "category": "TIU",
+            "text": "Suatu pekerjaan dapat diselesaikan oleh 6 orang dalam 12 hari. Jika pekerjaan tersebut dikerjakan oleh 9 orang dengan kemampuan yang sama, waktu yang dibutuhkan adalah…",
+            "options": [
+              {
+                "id": "o1",
+                "text": "6 hari",
+                "score": 0
+              },
+              {
+                "id": "o2",
+                "text": "8 hari",
+                "score": 5
+              },
+              {
+                "id": "o3",
+                "text": "9 hari",
+                "score": 0
+              },
+              {
+                "id": "o4",
+                "text": "10 hari",
+                "score": 0
+              },
+              {
+                "id": "o5",
+                "text": "18 hari",
+                "score": 0
+              }
+            ],
+            "mode": "binary",
+            "status": "aktif",
+            "version": 1,
+            "createdAt": 1795948265166,
+            "updatedAt": 1795948265166,
+            "assessmentType": "Uji Kompetensi",
+            "subcategory": "Penalaran",
+            "classification": "Kompetensi Dasar",
+            "difficulty": "sulit",
+            "irt": {
+              "a": 1.4,
+              "b": 1,
+              "c": 0.2
+            },
+            "key": "TIU-0004",
+            "bankNumber": 9
+          },
+          {
+            "id": "TIU-0005",
+            "category": "TIU",
+            "text": "Sinonim dari kata KONKLUSI adalah…",
+            "options": [
+              {
+                "id": "o1",
+                "text": "Kesimpulan",
+                "score": 5
+              },
+              {
+                "id": "o2",
+                "text": "Pendahuluan",
+                "score": 0
+              },
+              {
+                "id": "o3",
+                "text": "Gagasan",
+                "score": 0
+              },
+              {
+                "id": "o4",
+                "text": "Perdebatan",
+                "score": 0
+              },
+              {
+                "id": "o5",
+                "text": "Pertanyaan",
+                "score": 0
+              }
+            ],
+            "mode": "binary",
+            "status": "aktif",
+            "version": 1,
+            "createdAt": 1796034665166,
+            "updatedAt": 1796034665166,
+            "assessmentType": "Uji Kompetensi",
+            "subcategory": "Penalaran",
+            "classification": "Kompetensi Dasar",
+            "difficulty": "mudah",
+            "irt": {
+              "a": 1,
+              "b": -1,
+              "c": 0.2
+            },
+            "key": "TIU-0005",
+            "bankNumber": 10
+          }
+        ],
+        "theta": 0.25862552552818324,
+        "se": 0.6579708356912516,
+        "stopReason": "Maksimum soal"
+      },
+      "resultReview": {
+        "reviewed": true,
+        "finalized": true,
+        "note": "Hasil simulasi demo",
+        "adminId": "DEMO-ADMIN",
+        "at": 1797849065166
+      }
     }
   ],
   "events": [
@@ -13682,8 +16498,341 @@
       "userId": "DEMO-ADMIN",
       "action": "Akun demo peserta Saeful Assegaf: paket latihan dan riwayat hasil disiapkan",
       "at": 1797842765950
+    },
+    {
+      "id": "ACAT-ADMIN-SEED",
+      "userId": "DEMO-ADMIN",
+      "action": "Asesmen periode mendatang dibuat dan jadwal ujian disiapkan",
+      "at": 1797849065166
+    },
+    {
+      "id": "ACAT-PESERTA-SEED",
+      "userId": "DEMO-ADMIN",
+      "action": "Penambahan peserta: 50 akun dummy tersedia untuk demonstrasi",
+      "at": 1797845888014
+    },
+    {
+      "id": "ACAT-JADWAL-SEED",
+      "userId": "DEMO-ADMIN",
+      "action": "Perubahan jadwal: sesi demo periode mendatang ditetapkan",
+      "at": 1797847688014
     }
   ],
   "revokedSessions": [],
-  "demoRevision": 4
+  "demoRevision": 5,
+  "blueprints": [
+    {
+      "id": "PKT-tes-pengangkatan-ahli-pertama",
+      "code": "PKT-1",
+      "title": "Tes Pengangkatan Ahli Pertama",
+      "description": "Ujian simulasi kompetensi jabatan fungsional untuk pengangkatan jenjang Ahli Pertama.",
+      "assessmentType": "Uji Kompetensi",
+      "level": "Ahli Pertama",
+      "durationMinutes": 90,
+      "passingGrade": 45,
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "questionIds": [
+        "TWK-0001",
+        "TWK-0002",
+        "TWK-0003",
+        "TWK-0004",
+        "TWK-0005",
+        "TIU-0001",
+        "TIU-0002",
+        "TIU-0003",
+        "TIU-0004",
+        "TIU-0005",
+        "TKP-0001",
+        "TKP-0002",
+        "TKP-0003",
+        "TKP-0004",
+        "TKP-0005"
+      ],
+      "status": "active",
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166
+    },
+    {
+      "id": "PKT-uji-kompetensi-kenaikan-ahli-muda",
+      "code": "PKT-2",
+      "title": "Uji Kompetensi Kenaikan Jenjang Ahli Muda",
+      "description": "Uji kompetensi bagi pejabat fungsional yang akan naik jenjang dari Ahli Pertama ke Ahli Muda.",
+      "assessmentType": "Uji Kompetensi",
+      "level": "Ahli Muda",
+      "durationMinutes": 90,
+      "passingGrade": 45,
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "questionIds": [
+        "TWK-0001",
+        "TWK-0002",
+        "TWK-0003",
+        "TWK-0004",
+        "TWK-0005",
+        "TIU-0001",
+        "TIU-0002",
+        "TIU-0003",
+        "TIU-0004",
+        "TIU-0005",
+        "TKP-0001",
+        "TKP-0002",
+        "TKP-0003",
+        "TKP-0004",
+        "TKP-0005"
+      ],
+      "status": "active",
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166
+    },
+    {
+      "id": "PKT-tryout-seleksi-kompetensi-dasar",
+      "code": "PKT-3",
+      "title": "Try Out Seleksi Kompetensi Dasar",
+      "description": "Latihan seleksi kompetensi dasar untuk membiasakan peserta dengan sistem CAT.",
+      "assessmentType": "Uji Kompetensi",
+      "level": "Ahli Pertama",
+      "durationMinutes": 90,
+      "passingGrade": 45,
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "questionIds": [
+        "TWK-0001",
+        "TWK-0002",
+        "TWK-0003",
+        "TWK-0004",
+        "TWK-0005",
+        "TIU-0001",
+        "TIU-0002",
+        "TIU-0003",
+        "TIU-0004",
+        "TIU-0005",
+        "TKP-0001",
+        "TKP-0002",
+        "TKP-0003",
+        "TKP-0004",
+        "TKP-0005"
+      ],
+      "status": "active",
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166
+    },
+    {
+      "id": "PKT-demo-hasil-dan-pengawasan-ukom",
+      "code": "PKT-4",
+      "title": "[DEMO] UKOM Hasil & Pengawasan",
+      "description": "Paket simulasi untuk mencoba hasil ujian dan pengawasan. Bukan pelaksanaan ujian peserta nyata.",
+      "assessmentType": "Uji Kompetensi",
+      "level": "Ahli Pertama",
+      "durationMinutes": 90,
+      "passingGrade": 45,
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "questionIds": [
+        "TWK-0001",
+        "TWK-0002",
+        "TWK-0003",
+        "TWK-0004",
+        "TWK-0005",
+        "TIU-0001",
+        "TIU-0002",
+        "TIU-0003",
+        "TIU-0004",
+        "TIU-0005",
+        "TKP-0001",
+        "TKP-0002",
+        "TKP-0003",
+        "TKP-0004",
+        "TKP-0005"
+      ],
+      "status": "active",
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166
+    },
+    {
+      "id": "PKT-demo-latihan-ukom-saeful-assegaf",
+      "code": "PKT-5",
+      "title": "[DEMO] Latihan UKOM Saeful Assegaf",
+      "description": "Paket latihan yang dapat langsung dikerjakan oleh akun demo Saeful Assegaf.",
+      "assessmentType": "Uji Kompetensi",
+      "level": "Ahli Pertama",
+      "durationMinutes": 90,
+      "passingGrade": 45,
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "questionIds": [
+        "TWK-0001",
+        "TWK-0002",
+        "TWK-0003",
+        "TWK-0004",
+        "TWK-0005",
+        "TIU-0001",
+        "TIU-0002",
+        "TIU-0003",
+        "TIU-0004",
+        "TIU-0005",
+        "TKP-0001",
+        "TKP-0002",
+        "TKP-0003",
+        "TKP-0004",
+        "TKP-0005"
+      ],
+      "status": "active",
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166
+    },
+    {
+      "id": "PKT-demo-riwayat-ukom-saeful-assegaf",
+      "code": "PKT-6",
+      "title": "[DEMO] Riwayat UKOM Saeful Assegaf",
+      "description": "Contoh hasil ujian dan sertifikat pada akun demo Saeful Assegaf.",
+      "assessmentType": "Uji Kompetensi",
+      "level": "Ahli Pertama",
+      "durationMinutes": 90,
+      "passingGrade": 45,
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "questionIds": [
+        "TWK-0001",
+        "TWK-0002",
+        "TWK-0003",
+        "TWK-0004",
+        "TWK-0005",
+        "TIU-0001",
+        "TIU-0002",
+        "TIU-0003",
+        "TIU-0004",
+        "TIU-0005",
+        "TKP-0001",
+        "TKP-0002",
+        "TKP-0003",
+        "TKP-0004",
+        "TKP-0005"
+      ],
+      "status": "active",
+      "adaptive": {
+        "enabled": false,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "createdAt": 1797244265166,
+      "updatedAt": 1797244265166
+    },
+    {
+      "id": "PKT-DEMO-ADAPTIVE",
+      "code": "PKT-3PL-DEMO",
+      "title": "[DEMO] Adaptive 3PL",
+      "description": "Ujian simulasi kompetensi jabatan fungsional untuk pengangkatan jenjang Ahli Pertama.",
+      "assessmentType": "Uji Kompetensi",
+      "level": "Ahli Pertama",
+      "durationMinutes": 90,
+      "passingGrade": 30,
+      "instructions": "Baca pertanyaan dengan teliti. Simpan jawaban sebelum berpindah soal.",
+      "terms": "Peserta memenuhi angka kredit minimum dan menerima undangan ukom.",
+      "questionIds": [
+        "TWK-0001",
+        "TWK-0002",
+        "TWK-0003",
+        "TWK-0004",
+        "TWK-0005",
+        "TIU-0001",
+        "TIU-0002",
+        "TIU-0003",
+        "TIU-0004",
+        "TIU-0005"
+      ],
+      "status": "active",
+      "adaptive": {
+        "enabled": true,
+        "model": "3PL",
+        "selection": "mfi",
+        "initialTheta": 0,
+        "minQuestions": 5,
+        "maxQuestions": 10,
+        "stopping": "length",
+        "targetSE": 0.4
+      },
+      "createdAt": 1797849065166,
+      "updatedAt": 1797849065166
+    }
+  ],
+  "classifications": [
+    {
+      "id": "CLS-TWK-0001",
+      "assessmentType": "Uji Kompetensi",
+      "category": "TWK",
+      "subcategory": "Kebangsaan",
+      "classification": "Kompetensi Dasar"
+    },
+    {
+      "id": "CLS-TIU-0001",
+      "assessmentType": "Uji Kompetensi",
+      "category": "TIU",
+      "subcategory": "Penalaran",
+      "classification": "Kompetensi Dasar"
+    },
+    {
+      "id": "CLS-TKP-0001",
+      "assessmentType": "Uji Kompetensi",
+      "category": "TKP",
+      "subcategory": "Perilaku Kerja",
+      "classification": "Kompetensi Dasar"
+    }
+  ],
+  "syncJobs": []
 }

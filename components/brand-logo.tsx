@@ -31,15 +31,15 @@ export function BrandLogo({
 }) {
   return (
     <div className={cn("flex items-center gap-3", className)}>
-      <BrandMark className={cn(inverted)} />
+      <BrandMark className={cn('hidden sm:flex', inverted && 'text-primary-foreground')} />
       <div className="flex flex-col leading-tight">
         <span
           className={cn(
-            "text-base font-extrabold tracking-tight",
+            "max-w-[10rem] truncate text-sm font-extrabold tracking-tight sm:max-w-none sm:text-base",
             inverted ? "text-primary-foreground" : "text-primary",
           )}
         >
-          CAT SIM JF
+          A-CAT Intelligence
         </span>
         {showSubtitle && (
           <span
@@ -48,7 +48,7 @@ export function BrandLogo({
               inverted ? "text-primary-foreground/70" : "text-muted-foreground",
             )}
           >
-            Computer Assisted Test Jabatan Fungsional
+            Adaptive Computer Assisted Test
           </span>
         )}
       </div>

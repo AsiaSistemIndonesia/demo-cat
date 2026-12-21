@@ -53,7 +53,7 @@ export function ExamInfoView({ exam }: { exam: PublicExam }) {
   const info = [
     { icon: GraduationCap, label: 'Jenjang Jabatan', value: exam.level },
     { icon: Clock, label: 'Durasi', value: `${exam.durationMinutes} menit` },
-    { icon: FileText, label: 'Total Soal', value: `${exam.totalQuestions} soal` },
+    { icon: FileText, label: exam.adaptiveEnabled ? 'Target Soal Adaptif' : 'Total Soal', value: exam.adaptiveEnabled ? `${exam.adaptiveMinQuestions}–${exam.adaptiveMaxQuestions} soal` : `${exam.totalQuestions} soal` },
     { icon: Target, label: 'Passing Grade', value: String(exam.passingGrade) },
   ]
 

@@ -44,6 +44,7 @@ export function LoginForm() {
 
   return (
     <>
+      <h1 className="mb-3 text-center text-2xl font-extrabold tracking-tight text-white">A-CAT Intelligence</h1>
       <h2 className="text-xl font-regulard mb-6 text-center text-white">
         Masuk ke akun anda
       </h2>

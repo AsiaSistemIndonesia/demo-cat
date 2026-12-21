@@ -1,7 +1,9 @@
-# Implementation Plan: Role Admin dan Sidebar CAT SIM JF
+# Implementation Plan: A-CAT Intelligence
 
 Tanggal: 21 Desember 2026  
 Status: Diimplementasikan sebagai demo berbasis JSON sesuai instruksi lanjutan pengguna. Lihat `DEMO.md` untuk akun, cara menjalankan, dan batasan Vercel.
+
+Pembaruan fitur A-CAT: dashboard lima bagian, bank soal/Excel/parameter IRT, pemisahan paket dan pelaksanaan, wizard enam tahap, Analisis Hasil, serta monitoring per sesi telah diimplementasikan. Card Ruang Administrator dihapus. Lihat `ACAT_IMPLEMENTATION.md` untuk rincian arsitektur, metode adaptive, publikasi, dan batas integrasi SI-JFI.
 
 ## Penyesuaian cakupan demo
 
@@ -218,7 +220,7 @@ Setiap tahap menghasilkan fungsi yang dapat diperiksa. Halaman UI yang masih mem
 - [x] Rekap/filter hasil, pemeriksaan jawaban, capaian kategori, dan ekspor CSV.
 - [x] Monitoring progres, heartbeat, event tab/fullscreen, polling, timeline, dan catatan pengawas.
 - [x] Seed JSON disertakan dalam output tracing Next.js untuk Vercel.
-- [x] TypeScript, 28 pengujian domain, dan 65 pemeriksaan HTTP lulus. Build produksi berhasil. Evaluasi aturan juga diuji dengan 10.000 kandidat (bukan pengujian sesi bersamaan).
+- [x] TypeScript, 40 pengujian domain, dan 90 pemeriksaan HTTP lulus. Build produksi berhasil. Evaluasi aturan juga diuji dengan 10.000 kandidat (bukan pengujian sesi bersamaan).
 - [ ] Pemeriksaan visual interaktif dan keyboard pada browser desktop/mobile.
 - [ ] Deployment aktual ke Vercel; belum diminta untuk menerbitkan aplikasi.
 

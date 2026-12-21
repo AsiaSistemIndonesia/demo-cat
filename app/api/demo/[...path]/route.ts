@@ -5,11 +5,18 @@ import { adminData, currentStore, participantExams, publicAttempt, savePackage, 
 import { AppError, check, text } from '@/lib/validation';
 import { changeStore } from '@/lib/json-store';
 import { applyParticipantImport, previewParticipantImport } from '@/lib/participant-import';
+import { saveBlueprint, saveExecution, executionAction, supervisorAction, publicationAction, importQuestionRows, deleteQuestion, saveClassification, sendSyncJob } from '@/lib/acat-service';
+import { createWorkbook, readWorkbook, questionHeaders } from '@/lib/excel';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export async function GET(_request: Request, { params }: { params: Promise<{ path: string[] }> }) {
   try {
     const { path } = await params;
+    if (path.join('/') === 'admin/question-template') {
+      await requireApiUser('admin');
+      const file = createWorkbook([questionHeaders, ['ACAT-IMP-001', 'Contoh pertanyaan minimal lima karakter?', 'Uji Kompetensi', 'TIU', 'Logika', 'Dasar', 'binary', 'sedang', 'draft', 'Jawaban benar', 'Jawaban lain', 'Opsi C', 'Opsi D', 'Opsi E', 'A', '', 'Pembahasan contoh', '', '1.2', '0', '0.2']]);
+      return new NextResponse(new Uint8Array(file), { headers: { 'Content-Type': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'Content-Disposition': 'attachment; filename="template-soal-acat.xlsx"' } });
+    }
     if (path.join('/') === 'admin/data') { await requireApiUser('admin'); return NextResponse.json(adminData(), { headers: { 'Cache-Control': 'no-store' } }); }
     const user = await requireApiUser('peserta');
     if (path.join('/') === 'exams') return NextResponse.json(participantExams(user.id));
@@ -26,6 +33,20 @@ export async function POST(request: Request, { params }: { params: Promise<{ pat
     checkOrigin(request); const { path } = await params; const body = await readBody(request);
     if (path[0] === 'admin') {
       const user = await requireApiUser('admin');
+      if (path[1] === 'monitoring-start') {
+        const slug = text(body.slug, 'Ujian');
+        changeStore(s => { const exam = s.packages.find(p => p.slug === slug); check(exam && exam.publication === 'published' && !exam.cancelledAt && exam.endsAt > Date.now(), 'Sesi tidak tersedia untuk monitoring aktif'); s.audit.push({ id: crypto.randomUUID(), userId: user.id, action: `Mulai monitoring: ${exam.title}`, at: Date.now() }); });
+        return NextResponse.json({ success: true });
+      }
+      if (path[1] === 'blueprints') return NextResponse.json(saveBlueprint(body.data, user.id, body.create === true));
+      if (path[1] === 'executions') return NextResponse.json(saveExecution(body.data, user.id, body.create === true));
+      if (path[1] === 'execution-action') return NextResponse.json(executionAction(body, user.id));
+      if (path[1] === 'supervisor-action') return NextResponse.json(supervisorAction(body, user.id));
+      if (path[1] === 'publication-action') return NextResponse.json(publicationAction(body, user.id));
+      if (path[1] === 'classifications') return NextResponse.json(saveClassification(body, user.id));
+      if (path[1] === 'question-delete') return NextResponse.json(deleteQuestion(text(body.id, 'Kode soal'), user.id));
+      if (path[1] === 'question-import') { check(typeof body.file === 'string' && body.file.length <= 2100000 && typeof body.apply === 'boolean', 'File impor tidak valid'); return NextResponse.json(importQuestionRows(readWorkbook(Buffer.from(body.file, 'base64')), body.apply, user.id)); }
+      if (path[1] === 'sync-send') return NextResponse.json(await sendSyncJob(text(body.id, 'Antrean'), user.id));
       if (path[1] === 'questions') return NextResponse.json(saveQuestion(body.data, user.id, body.create === true));
       if (path[1] === 'packages') return NextResponse.json(savePackage(body.data, user.id, body.create === true));
       if (path[1] === 'participant-import') {
@@ -46,7 +67,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ pat
     } else if (path[0] === 'attempts' && path.length === 2) {
       const user = await requireApiUser('peserta'); const lease = text(body.lease, 'Identitas sesi', 36, 36); check(/^[0-9a-f-]{36}$/i.test(lease), 'Identitas sesi tidak valid');
       const action = { type: text(body.type, 'Aksi', 1, 20), questionKey: body.questionKey == null ? undefined : text(body.questionKey, 'Soal', 1, 100), optionId: body.optionId == null ? undefined : text(body.optionId, 'Opsi', 1, 50), kind: body.kind == null ? undefined : text(body.kind, 'Event', 1, 50), eventId: body.eventId == null ? undefined : text(body.eventId, 'ID event', 1, 100) };
-      const a = action.type === 'start' ? startAttempt(user, path[1], lease) : updateAttempt(user.id, path[1], lease, action); return NextResponse.json(publicAttempt(a));
+      const a = action.type === 'start' ? startAttempt(user, path[1], lease, body.accessCode == null ? undefined : text(body.accessCode, 'Kode akses', 0, 100)) : updateAttempt(user.id, path[1], lease, action); return NextResponse.json(publicAttempt(a));
     }
     throw new AppError('Tidak ditemukan', 404);
   } catch (error) { return apiError(error); }

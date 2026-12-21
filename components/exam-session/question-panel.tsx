@@ -12,6 +12,7 @@ import { Button } from '@/components/ui/button'
 import type { PublicQuestion as ExamQuestion } from '@/lib/types'
 import type { Category } from '@/lib/mock-data'
 import { cn } from '@/lib/utils'
+import { QuestionMedia } from '@/components/question-media'
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E']
 
@@ -37,6 +38,7 @@ export function QuestionPanel({
   onSave,
   onSaveNext,
   onSubmit,
+  allowNavigation = true,
 }: {
   question: ExamQuestion
   index: number
@@ -53,6 +55,7 @@ export function QuestionPanel({
   onSave: () => void
   onSaveNext: () => void
   onSubmit: () => void
+  allowNavigation?: boolean
 }) {
   return (
     <section
@@ -68,7 +71,7 @@ export function QuestionPanel({
             {question.category}
           </Badge>
           <span className="hidden text-xs text-muted-foreground md:inline">
-            {categoryName[question.category]}
+            {categoryName[question.category] ?? question.category}
           </span>
         </div>
         <SaveState isSaved={isSaved} isDirty={isDirty} justSaved={justSaved} />
@@ -76,6 +79,7 @@ export function QuestionPanel({
 
       <div className="flex flex-1 flex-col gap-6 px-5 py-6 md:px-8 md:py-8">
         <p className="text-base leading-relaxed text-pretty md:text-lg">{question.text}</p>
+        {question.mediaUrl && <QuestionMedia url={question.mediaUrl} />}
 
         <div role="radiogroup" aria-label="Pilihan jawaban" className="flex flex-col gap-3">
           {question.options.map((option, i) => {
@@ -114,12 +118,12 @@ export function QuestionPanel({
 
       <div className="flex flex-col-reverse gap-3 border-t bg-muted/60 px-5 py-4 sm:flex-row sm:items-center sm:justify-between md:px-8">
         <div className="flex gap-2">
-          <Button variant="outline" size="lg" className="h-10" onClick={onPrev} disabled={disabled || index === 0}>
+          <Button variant="outline" size="lg" className="h-10" onClick={onPrev} disabled={disabled || !allowNavigation || index === 0}>
             <ChevronLeft />
             Sebelumnya
           </Button>
           {!isLast && (
-            <Button variant="ghost" size="lg" className="h-10" onClick={onSkip} disabled={disabled}>
+            <Button variant="ghost" size="lg" className="h-10" onClick={onSkip} disabled={disabled || !allowNavigation}>
               Lewati
               <SkipForward />
             </Button>

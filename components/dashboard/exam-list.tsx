@@ -34,7 +34,7 @@ export function ExamList({ exams }: { exams: PublicExam[] }) {
 function ExamCard({ exam, status }: { exam: PublicExam; status: PublicExam['status'] }) {
   const meta = [
     { icon: GraduationCap, label: 'Jenjang', value: exam.level },
-    { icon: FileText, label: 'Total Soal', value: `${exam.totalQuestions} soal` },
+    { icon: FileText, label: exam.adaptiveEnabled ? 'Target Adaptif' : 'Total Soal', value: exam.adaptiveEnabled ? `${exam.adaptiveMinQuestions}–${exam.adaptiveMaxQuestions} soal` : `${exam.totalQuestions} soal` },
     { icon: Clock, label: 'Durasi', value: `${exam.durationMinutes} menit` },
     { icon: Target, label: 'Passing Grade', value: String(exam.passingGrade) },
   ]

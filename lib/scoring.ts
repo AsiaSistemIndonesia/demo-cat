@@ -9,5 +9,7 @@ export function calculateResult(attempt: Attempt, finishedAt: number): Result {
     score += selected.score; bucket.score += selected.score;
     if (selected.score === 5) correct++; else if (selected.score > 0) partial++; else wrong++;
   }
-  return { slug: attempt.slug, score, maxScore: attempt.questions.length * 5, correct, partial, wrong, unanswered, total: attempt.questions.length, passingGrade: attempt.exam.passingGrade, passed: score >= attempt.exam.passingGrade, startedAt: attempt.startedAt, finishedAt, categoryScores };
+  const passingGrade = attempt.exam.adaptive?.enabled ? Math.round(attempt.exam.passingGrade / Math.max(1, attempt.exam.totalQuestions * 5) * (attempt.questions.length * 5) * 100) / 100 : attempt.exam.passingGrade;
+  return { slug: attempt.slug, score, maxScore: attempt.questions.length * 5, correct, partial, wrong, unanswered, total: attempt.questions.length, passingGrade, passed: score >= passingGrade, startedAt: attempt.startedAt, finishedAt, categoryScores,
+    ...(attempt.adaptiveState ? { theta: attempt.adaptiveState.theta, standardError: attempt.adaptiveState.se, stoppingReason: attempt.adaptiveState.stopReason ?? 'Dikirim peserta / batas waktu' } : {}) };
 }

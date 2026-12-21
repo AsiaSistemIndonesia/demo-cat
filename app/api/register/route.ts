@@ -13,6 +13,7 @@ export async function POST(request: Request) {
     changeStore(s => {
       check(!s.users.some(u => u.email === email), 'NIP sudah terdaftar');
       s.users.push({ id: `PST-${randomUUID()}`, name, nip, username: nip, email, role: 'peserta', passwordHash: hashPassword(password), institution: optional('institution') || '-', tempatLahir: optional('tempatLahir'), tglLahir: optional('tglLahir'), tmt: optional('tmt'), noHp: optional('noHp') });
+      s.audit.push({ id: randomUUID(), userId: 'registration', action: `Penambahan peserta: ${name}`, at: Date.now() });
     });
     return NextResponse.json({ success: true, message: `Pendaftaran berhasil! Simpan kredensial ini — Email: ${email}, Kata sandi: ${password}` });
   } catch (error) { return apiError(error); }

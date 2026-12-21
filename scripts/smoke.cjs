@@ -23,9 +23,9 @@ async function login(email, password) {
   assert.equal(admin.data.redirectTo, '/admin/dashboard'); assert.equal(participant.data.redirectTo, '/dashboard'); checks++;
   await expectStatus(await request('/api/demo/admin/data', participant.cookie), 403);
   const wrongRole = await request('/admin/dashboard', participant.cookie); assert.equal(wrongRole.status, 307); assert.equal(wrongRole.headers.get('location'), '/dashboard'); checks++;
-  for (const module of ['dashboard', 'bank-soal', 'paket-ujian', 'hasil-ujian', 'pengawasan']) {
+  for (const module of ['dashboard', 'bank-soal', 'paket-ujian', 'manajemen-ujian', 'analisis-hasil', 'pengawasan']) {
     const response = await request('/admin/' + module, admin.cookie); await expectStatus(response, 200);
-    assert.ok((await response.text()).includes('app-sidebar')); checks++;
+    const html = await response.text(); assert.ok(html.includes('app-sidebar')); assert.ok(html.includes('A-CAT Intelligence')); assert.ok(!html.includes('Ruang Administrator')); checks++;
   }
   const dashboard = await request('/dashboard', participant.cookie); await expectStatus(dashboard, 200); assert.ok((await dashboard.text()).includes('Hasil Ujian Saya')); checks++;
   const saefulExams = await (await request('/api/demo/exams', participant.cookie)).json();
@@ -39,8 +39,27 @@ async function login(email, password) {
   const demoLive = data.attempts.filter(a => a.demoScenario);
   assert.equal(demoLive.length, 4); assert.ok(demoLive.every(a => a.status === 'active' && a.deadline > data.updatedAt)); checks++;
   assert.equal(demoLive.filter(a => data.updatedAt - a.lastSeen <= 45000).length, 3); checks++;
-  const resultHtml = await (await request('/admin/hasil-ujian', admin.cookie)).text();
+  const previousResult = await request('/admin/hasil-ujian', admin.cookie); assert.equal(previousResult.status, 307); checks++;
+  const resultHtml = await (await request('/admin/analisis-hasil', admin.cookie)).text();
   assert.ok(resultHtml.includes('Semua peserta')); assert.ok(!resultHtml.includes('placeholder="Cari nama / judul / NIP"')); checks++;
+  const monitoringHtml = await (await request('/admin/pengawasan', admin.cookie)).text(); assert.ok(monitoringHtml.includes('Mulai Monitoring')); checks++;
+  const template = await request('/api/demo/admin/question-template', admin.cookie); await expectStatus(template, 200);
+  assert.ok(template.headers.get('content-type').includes('spreadsheetml')); checks++;
+  const workbook = Buffer.from(await template.arrayBuffer()); assert.equal(workbook.readUInt32LE(0), 0x04034b50); checks++;
+  const importCheck = await request('/api/demo/admin/question-import', admin.cookie, { file: workbook.toString('base64'), apply: false }); await expectStatus(importCheck, 200); assert.equal((await importCheck.json()).count, 1); checks++;
+  const originalBlueprint = data.blueprints.find(b => b.status === 'active'), binaryIds = data.questions.filter(q => q.mode === 'binary' && q.status === 'aktif').map(q => q.id);
+  const blueprint = { ...originalBlueprint, id: randomUUID(), code: randomUUID(), title: 'Paket Adaptive HTTP', questionIds: binaryIds, passingGrade: 30, adaptive: { enabled: true, model: '3PL', selection: 'mfi', initialTheta: 0, minQuestions: 3, maxQuestions: 5, stopping: 'length', targetSE: 0.4 } };
+  await expectStatus(await request('/api/demo/admin/blueprints', admin.cookie, { data: blueprint, create: true }), 200);
+  const adaptiveSlug = 'adaptive-http-' + Date.now(), adaptiveLease = randomUUID();
+  await expectStatus(await request('/api/demo/admin/executions', admin.cookie, { data: { ...data.packages[0], slug: adaptiveSlug, code: adaptiveSlug, title: 'Asesmen Adaptive HTTP', blueprintId: blueprint.id, startsAt: Date.now() - 60000, endsAt: Date.now() + 3600000, accessOpensAt: Date.now() - 60000, accessCode: 'TEST-ACAT', publication: 'published' }, create: true }), 200);
+  await expectStatus(await request('/api/demo/admin/monitoring-start', admin.cookie, { slug: adaptiveSlug }), 200);
+  await expectStatus(await request(`/api/demo/attempts/${adaptiveSlug}`, participant.cookie, { type: 'start', lease: adaptiveLease, accessCode: 'WRONG' }), 400);
+  const adaptiveStart = await request(`/api/demo/attempts/${adaptiveSlug}`, participant.cookie, { type: 'start', lease: adaptiveLease, accessCode: 'TEST-ACAT' }); await expectStatus(adaptiveStart, 200); let adaptiveAttempt = await adaptiveStart.json();
+  assert.equal(adaptiveAttempt.questions.length, 1); assert.ok(!('adaptiveState' in adaptiveAttempt)); checks++;
+  await expectStatus(await request('/api/demo/admin/supervisor-action', admin.cookie, { attemptId: adaptiveAttempt.id, action: 'warn', message: 'Peringatan uji monitoring HTTP' }), 200);
+  for (let i = 0; i < 5; i++) { const question = adaptiveAttempt.questions.at(-1); const answer = await request(`/api/demo/attempts/${adaptiveSlug}`, participant.cookie, { type: 'answer', lease: adaptiveLease, questionKey: question.key, optionId: question.options[0].id }); await expectStatus(answer, 200); adaptiveAttempt = await answer.json(); }
+  assert.equal(adaptiveAttempt.status, 'finished'); assert.equal(adaptiveAttempt.questions.length, 5); assert.ok(adaptiveAttempt.warnings.length > 0); checks++;
+  for (const action of ['finalize', 'publish', 'queue-sync']) await expectStatus(await request('/api/demo/admin/publication-action', admin.cookie, { slug: adaptiveSlug, action }), 200);
   await expectStatus(await request(`/api/demo/attempts/${demoLive[0].slug}`, (await login(data.participants.find(u => u.id === demoLive[0].userId).email, 'PesertaDemo2026!')).cookie, { type: 'submit', lease: randomUUID() }), 409);
   assert.ok(data.participants.length >= 50); checks++;
   const excluded = await login('peserta005@cat.demo', 'PesertaDemo2026!');
@@ -80,5 +99,5 @@ async function login(email, password) {
   await expectStatus(await request('/api/register', null, { name: 'Registrasi Uji HTTP', nip, role: 'admin', creditPoints: 999, ukomInvitations: [original.assignmentRule.ukomId] }), 200);
   const after = await (await request('/api/demo/admin/data', admin.cookie)).json(); assert.equal(after.participants.find(u => u.nip === nip).role, 'peserta'); checks++;
   assert.equal(after.participants.find(u => u.nip === nip).creditPoints, undefined); assert.equal(after.participants.find(u => u.nip === nip).ukomInvitations, undefined); checks++;
-  console.log(`Lulus ${checks} pemeriksaan HTTP: autentikasi, role, penugasan otomatis, impor massal, lima menu, sesi, hasil, monitoring, logout, dan registrasi.`);
+  console.log(`Lulus ${checks} pemeriksaan HTTP: autentikasi, enam menu admin, Excel, paket/ujian terpisah, adaptive, token, pengawasan, publikasi, dan antrean SI-JFI.`);
 })().catch(error => { console.error(error); process.exitCode = 1; });

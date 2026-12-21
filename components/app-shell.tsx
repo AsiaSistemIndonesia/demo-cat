@@ -10,7 +10,6 @@ import {
   LogOut,
   Menu,
   Monitor,
-  ShieldCheck,
   X,
 } from "lucide-react";
 import { BrandLogo } from "./brand-logo";
@@ -23,11 +22,12 @@ const adminMenus = [
   { href: "/admin/bank-soal", label: "Bank Soal", icon: BookOpen },
   {
     href: "/admin/paket-ujian",
-    label: "Pengaturan Paket Ujian",
+    label: "Manajemen Paket Ujian",
     icon: ClipboardList,
   },
-  { href: "/admin/hasil-ujian", label: "Pengecekan Hasil Ujian", icon: Award },
-  { href: "/admin/pengawasan", label: "Modul Pengawasan", icon: Monitor },
+  { href: "/admin/manajemen-ujian", label: "Manajemen Ujian", icon: ClipboardList },
+  { href: "/admin/analisis-hasil", label: "Analisis Hasil", icon: Award },
+  { href: "/admin/pengawasan", label: "Monitoring dan Pengawasan", icon: Monitor },
 ];
 const participantMenus = [
   { href: "/dashboard", label: "Daftar Ujian", icon: ClipboardList },
@@ -105,15 +105,6 @@ export function AppShell({
   }
   const navigation = (
     <>
-      <div className="mb-7 rounded-xl bg-secondary p-4">
-        <ShieldCheck className="mb-2 size-6 text-primary" />
-        <p className="text-sm font-bold">
-          {user.role === "admin" ? "Ruang Administrator" : "Portal Peserta"}
-        </p>
-        <p className="mt-1 text-xs text-muted-foreground">
-          CAT SIM Jabatan Fungsional
-        </p>
-      </div>
       <p className="mb-3 px-3 text-[11px] font-bold uppercase tracking-widest text-muted-foreground">
         Menu utama
       </p>
@@ -167,7 +158,7 @@ export function AppShell({
             </Button>
             <Link
               href={user.role === "admin" ? "/admin/dashboard" : "/dashboard"}
-              aria-label="CAT SIM JF Dashboard"
+              aria-label="A-CAT Intelligence Dashboard"
             >
               <BrandLogo showSubtitle={false} />
             </Link>

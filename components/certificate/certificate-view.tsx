@@ -9,7 +9,7 @@ import type { Result } from '@/lib/types'
 import { cn } from '@/lib/utils'
 
 export function CertificateView({ exam, participant, result }: { exam: Exam; participant: Participant; result: Result }) {
-  const certificateNo = `CAT-JF/${participant.id}/${String(result.finishedAt)}`
+  const certificateNo = `ACAT/${participant.id}/${String(result.finishedAt)}`
 
   return (
     <div className="flex min-h-dvh flex-col items-center gap-6 bg-muted px-4 py-8 print:block print:bg-card print:p-0">
@@ -41,9 +41,9 @@ export function CertificateView({ exam, participant, result }: { exam: Exam; par
             <div className="flex items-center gap-3">
               <BrandMark className="size-12 text-base" />
               <div className="flex flex-col leading-tight">
-                <span className="text-sm font-extrabold tracking-tight text-primary">CAT SIM JF</span>
+                <span className="text-sm font-extrabold tracking-tight text-primary">A-CAT Intelligence</span>
                 <span className="text-xs text-muted-foreground">
-                  Computer Assisted Test Jabatan Fungsional
+                  Adaptive Computer Assisted Test
                 </span>
               </div>
             </div>
@@ -98,7 +98,7 @@ export function CertificateView({ exam, participant, result }: { exam: Exam; par
               <span className="text-muted-foreground">{new Intl.DateTimeFormat('id-ID', { dateStyle: 'long', timeZone: 'Asia/Jakarta' }).format(result.finishedAt)}</span>
               <span className="font-semibold">Ketua Panitia Seleksi</span>
               <span aria-hidden="true" className="my-3 h-10 w-44 border-b border-foreground/60" />
-              <span className="font-semibold">Sertifikat Demo CAT SIM JF</span>
+              <span className="font-semibold">Sertifikat Demo A-CAT Intelligence</span>
               <span className="text-muted-foreground">Dokumen simulasi</span>
             </div>
           </footer>

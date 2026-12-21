@@ -10,6 +10,7 @@ export function QuestionNav({
   onSelect,
   onSubmit,
   disabled,
+  adaptive = false,
 }: {
   questions: ExamQuestion[]
   currentIndex: number
@@ -17,6 +18,7 @@ export function QuestionNav({
   onSelect: (index: number) => void
   onSubmit: () => void
   disabled: boolean
+  adaptive?: boolean
 }) {
   return (
     <aside className="order-2 flex h-fit flex-col gap-5 rounded-xl border bg-card p-5 lg:sticky lg:top-24 lg:order-1">
@@ -35,7 +37,7 @@ export function QuestionNav({
             <li key={q.key}>
               <button
                 type="button"
-                disabled={disabled}
+                disabled={disabled || (adaptive && i !== questions.length - 1)}
                 onClick={() => onSelect(i)}
                 aria-current={isCurrent ? 'step' : undefined}
                 aria-label={`Soal ${i + 1}${isAnswered ? ', sudah dijawab' : ', belum dijawab'}`}

@@ -7,7 +7,7 @@ const _jakarta = Plus_Jakarta_Sans({ subsets: ["latin"] });
 const _mono = JetBrains_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "CAT SIM JF — Computer Assisted Test Jabatan Fungsional",
+  title: "A-CAT Intelligence — Adaptive Computer Assisted Test",
   description:
     "Sistem ujian berbasis komputer untuk peserta seleksi dan pengangkatan Jabatan Fungsional.",
   icons: [

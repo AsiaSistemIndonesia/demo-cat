@@ -1,4 +1,4 @@
-# Demo CAT SIM JF
+# Demo A-CAT Intelligence
 
 ## Menjalankan
 
@@ -19,7 +19,7 @@ Contoh paket pertama (ambang demo 100, kode `UKOM-DEMO-2026`): `peserta003@cat.d
 
 ## Alur mencoba
 
-1. Login admin untuk membuka dashboard, bank soal, pengaturan paket ujian, pengecekan hasil, dan pengawasan.
+1. Login admin untuk membuka Dashboard, Bank Soal, Manajemen Paket Ujian, Manajemen Ujian, Analisis Hasil, serta Monitoring dan Pengawasan. Panduan lengkap fitur baru ada di `ACAT_IMPLEMENTATION.md`.
 2. Paket pertama sudah dipublikasikan, berisi 15 soal unik, dan otomatis tersedia bagi peserta yang memenuhi angka kredit minimum **serta** mendapat undangan sesuai kode ukom. Paket lainnya berupa draft.
 3. Gunakan browser/profil terpisah untuk login sebagai Saeful Assegaf. Buka paket latihan, lalu mulai sesi ujian. Menu Hasil Ujian Saya sudah memuat riwayat hasil dan sertifikat demo.
 4. Simpan jawaban; admin dapat menekan Perbarui atau menunggu polling 10 detik pada pengawasan. Pindah tab akan menambahkan indikator aktivitas.
