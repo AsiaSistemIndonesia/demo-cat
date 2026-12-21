@@ -320,7 +320,7 @@ export default function RegistrasiPage() {
           <DatePicker
             className={inputClass(matchingErrors.tanggal_lahir)}
             selected={tglLahir ? tglLahir : null}
-            onChange={(date) => setTglLahir(date)}
+            onChange={(date: Date | null) => setTglLahir(date)}
             onSelect={(date) => setTglLahir(date)}
             dateFormat="dd-MM-yyyy"
             placeholderText="Tanggal Lahir (DD-MM-YYYY)"
@@ -368,7 +368,7 @@ export default function RegistrasiPage() {
           <DatePicker
             className={inputClass(matchingErrors.tmt_jabatan)}
             selected={tmt ? tmt : null}
-            onChange={(date) => setTmt(date)}
+            onChange={(date: Date | null) => setTmt(date)}
             onSelect={(date) => setTmt(date)}
             dateFormat="dd-MM-yyyy"
             placeholderText="TMT Jabatan (DD-MM-YYYY)"

@@ -1,7 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
-import { ExamProvider } from "@/components/exam-provider";
 import "./globals.css";
 
 const _jakarta = Plus_Jakarta_Sans({ subsets: ["latin"] });
@@ -33,7 +32,7 @@ export default function RootLayout({
   return (
     <html lang="id" className="bg-background">
       <body className="font-sans antialiased">
-        <ExamProvider>{children}</ExamProvider>
+        {children}
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>

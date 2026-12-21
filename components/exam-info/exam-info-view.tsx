@@ -16,7 +16,6 @@ import {
   Check,
   X,
 } from 'lucide-react'
-import { useExamStore } from '@/components/exam-provider'
 import { Badge } from '@/components/ui/badge'
 import { Button, buttonVariants } from '@/components/ui/button'
 import {
@@ -28,7 +27,7 @@ import {
   DialogTitle,
 } from '@/components/ui/dialog'
 import { Separator } from '@/components/ui/separator'
-import type { Exam } from '@/lib/mock-data'
+import type { PublicExam } from '@/lib/types'
 import { cn } from '@/lib/utils'
 
 const rules: { text: string; allowed: boolean }[] = [
@@ -38,17 +37,16 @@ const rules: { text: string; allowed: boolean }[] = [
   { text: 'Timer akan berjalan otomatis setelah ujian dimulai', allowed: true },
   { text: 'Jangan menutup browser selama ujian berlangsung', allowed: false },
   { text: 'Anda hanya dapat mengikuti ujian ini satu kali', allowed: false },
+  { text: 'Perpindahan halaman dan keluar fullscreen dicatat untuk ditinjau pengawas', allowed: false },
 ]
 
-export function ExamInfoView({ exam }: { exam: Exam }) {
+export function ExamInfoView({ exam }: { exam: PublicExam }) {
   const router = useRouter()
-  const { startExam } = useExamStore()
   const [confirmOpen, setConfirmOpen] = useState(false)
   const [starting, setStarting] = useState(false)
 
   function handleStart() {
     setStarting(true)
-    startExam(exam.slug)
     router.push(`/ujian/${exam.slug}/session`)
   }
 
@@ -166,9 +164,9 @@ export function ExamInfoView({ exam }: { exam: Exam }) {
               Pastikan Anda telah membaca seluruh informasi sebelum memulai.
             </p>
             <Separator />
-            <Button size="lg" className="h-11" onClick={() => setConfirmOpen(true)}>
+            <Button size="lg" className="h-11" disabled={exam.status !== 'tersedia' && !exam.inProgress} onClick={() => setConfirmOpen(true)}>
               <Play />
-              Mulai Ujian
+              {exam.inProgress ? 'Lanjutkan Ujian' : 'Mulai Ujian'}
             </Button>
             <Link
               href="/dashboard"
@@ -198,6 +196,8 @@ export function ExamInfoView({ exam }: { exam: Exam }) {
               <li>Timer akan berjalan otomatis</li>
               <li>Anda tidak dapat mengulangi ujian</li>
               <li>Pastikan koneksi internet stabil</li>
+              <li>Aktivitas meninggalkan halaman akan dicatat untuk pengawasan</li>
+              {exam.fullscreen && <li>Paket ini mewajibkan mode fullscreen</li>}
             </ul>
           </div>
           <DialogFooter className="gap-2">

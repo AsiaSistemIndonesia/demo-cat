@@ -9,14 +9,12 @@ import {
   GraduationCap,
   Target,
 } from 'lucide-react'
-import { useExamStore } from '@/components/exam-provider'
 import { StatusBadge } from '@/components/dashboard/status-badge'
 import { Button, buttonVariants } from '@/components/ui/button'
-import type { Exam } from '@/lib/mock-data'
+import type { PublicExam } from '@/lib/types'
 import { cn, formatDateRange } from '@/lib/utils'
 
-export function ExamList({ exams }: { exams: Exam[] }) {
-  const { results } = useExamStore()
+export function ExamList({ exams }: { exams: PublicExam[] }) {
 
   return (
     <ul className="flex flex-col gap-4">
@@ -24,15 +22,16 @@ export function ExamList({ exams }: { exams: Exam[] }) {
         <li key={exam.slug}>
           <ExamCard
             exam={exam}
-            status={results[exam.slug] ? 'selesai' : exam.status}
+            status={exam.status}
           />
         </li>
       ))}
+      {!exams.length && <li className="rounded-xl border bg-card p-10 text-center text-sm text-muted-foreground">Belum ada paket ujian yang ditugaskan kepada Anda.</li>}
     </ul>
   )
 }
 
-function ExamCard({ exam, status }: { exam: Exam; status: Exam['status'] }) {
+function ExamCard({ exam, status }: { exam: PublicExam; status: PublicExam['status'] }) {
   const meta = [
     { icon: GraduationCap, label: 'Jenjang', value: exam.level },
     { icon: FileText, label: 'Total Soal', value: `${exam.totalQuestions} soal` },
@@ -84,7 +83,7 @@ function ExamCard({ exam, status }: { exam: Exam; status: Exam['status'] }) {
             href={`/ujian/${exam.slug}/info`}
             className={cn(buttonVariants({ size: 'lg' }), 'h-10 px-5')}
           >
-            Mulai Ujian
+            {exam.inProgress ? 'Lanjutkan Ujian' : 'Mulai Ujian'}
             <ArrowRight />
           </Link>
         )}
@@ -93,7 +92,7 @@ function ExamCard({ exam, status }: { exam: Exam; status: Exam['status'] }) {
             href={`/ujian/${exam.slug}/result`}
             className={cn(buttonVariants({ variant: 'outline', size: 'lg' }), 'h-10 px-5')}
           >
-            Lihat Hasil
+            {exam.resultAvailable ? 'Lihat Hasil' : 'Status Hasil'}
           </Link>
         )}
         {status === 'belum-dimulai' && (

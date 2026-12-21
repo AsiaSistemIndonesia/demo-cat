@@ -15,12 +15,14 @@ export function SubmitDialog({
   answered,
   total,
   onConfirm,
+  busy = false,
 }: {
   open: boolean
   onOpenChange: (open: boolean) => void
   answered: number
   total: number
   onConfirm: () => void
+  busy?: boolean
 }) {
   const unanswered = total - answered
 
@@ -62,11 +64,11 @@ export function SubmitDialog({
         </ul>
 
         <DialogFooter className="gap-2">
-          <Button variant="outline" size="lg" className="h-10" onClick={() => onOpenChange(false)}>
+          <Button variant="outline" size="lg" className="h-10" disabled={busy} onClick={() => onOpenChange(false)}>
             Kembali
           </Button>
-          <Button size="lg" className="h-10" onClick={onConfirm}>
-            Ya, Submit Ujian
+          <Button size="lg" className="h-10" onClick={onConfirm} disabled={busy}>
+            {busy ? 'Mengirim…' : 'Ya, Submit Ujian'}
           </Button>
         </DialogFooter>
       </DialogContent>

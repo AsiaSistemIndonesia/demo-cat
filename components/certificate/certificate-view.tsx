@@ -3,15 +3,13 @@
 import Link from 'next/link'
 import { ArrowLeft, Printer } from 'lucide-react'
 import { BrandMark } from '@/components/brand-logo'
-import { useExamStore } from '@/components/exam-provider'
 import { Button, buttonVariants } from '@/components/ui/button'
-import { mockResult, type Exam, type Participant } from '@/lib/mock-data'
+import type { Exam, Participant } from '@/lib/mock-data'
+import type { Result } from '@/lib/types'
 import { cn } from '@/lib/utils'
 
-export function CertificateView({ exam, participant }: { exam: Exam; participant: Participant }) {
-  const { results } = useExamStore()
-  const result = results[exam.slug] ?? { ...mockResult, passingGrade: exam.passingGrade }
-  const certificateNo = `CAT-JF/${String(result.finishedAt).slice(-6)}/X/2026`
+export function CertificateView({ exam, participant, result }: { exam: Exam; participant: Participant; result: Result }) {
+  const certificateNo = `CAT-JF/${participant.id}/${String(result.finishedAt)}`
 
   return (
     <div className="flex min-h-dvh flex-col items-center gap-6 bg-muted px-4 py-8 print:block print:bg-card print:p-0">
@@ -97,11 +95,11 @@ export function CertificateView({ exam, participant }: { exam: Exam; participant
               Instansi
             </div>
             <div className="flex flex-col items-center gap-1 text-center text-xs">
-              <span className="text-muted-foreground">Medan, {exam.date}</span>
+              <span className="text-muted-foreground">{new Intl.DateTimeFormat('id-ID', { dateStyle: 'long', timeZone: 'Asia/Jakarta' }).format(result.finishedAt)}</span>
               <span className="font-semibold">Ketua Panitia Seleksi</span>
               <span aria-hidden="true" className="my-3 h-10 w-44 border-b border-foreground/60" />
-              <span className="font-semibold">Dr. Hendra Siregar, M.Si.</span>
-              <span className="font-mono text-muted-foreground">NIP. 197805162003121002</span>
+              <span className="font-semibold">Sertifikat Demo CAT SIM JF</span>
+              <span className="text-muted-foreground">Dokumen simulasi</span>
             </div>
           </footer>
         </div>

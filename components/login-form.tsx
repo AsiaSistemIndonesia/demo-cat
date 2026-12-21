@@ -30,7 +30,8 @@ export function LoginForm() {
       const data = await res.json();
 
       if (data.success) {
-        router.push("/dashboard");
+        router.push(data.redirectTo || "/dashboard");
+        router.refresh();
       } else {
         setErrorMsg(data.error || "Email atau password salah!");
         setIsLoading(false);
@@ -46,6 +47,12 @@ export function LoginForm() {
       <h2 className="text-xl font-regulard mb-6 text-center text-white">
         Masuk ke akun anda
       </h2>
+      <div className="mb-5 rounded-lg border border-white/20 bg-white/10 p-3 text-xs leading-relaxed text-white">
+        <p className="font-bold">Akun demo</p>
+        <p>Admin: admin@cat.demo / AdminDemo2026!</p>
+        <p>Peserta: Saeful Assegaf</p>
+        <p>saeful.assegaf@cat.go.id — gunakan kata sandi akun yang sudah ada</p>
+      </div>
       {errorMsg && (
         <div className="mb-4 p-3 bg-red-500/20 border border-red-500 rounded text-red-100 text-sm text-center">
           {errorMsg}

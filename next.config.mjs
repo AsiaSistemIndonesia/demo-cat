@@ -1,8 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  typescript: {
-    ignoreBuildErrors: true,
-  },
+  outputFileTracingIncludes: { '/*': ['./data/demo.json', './data/participants-demo.json'] },
   images: {
     unoptimized: true,
   },

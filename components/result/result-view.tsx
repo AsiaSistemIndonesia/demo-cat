@@ -2,25 +2,21 @@
 
 import Link from "next/link";
 import { ArrowLeft, BadgeCheck, CircleX, Download } from "lucide-react";
-import { useExamStore } from "@/components/exam-provider";
 import { buttonVariants } from "@/components/ui/button";
 import { formatDateTime, formatDuration } from "@/lib/exam-engine";
-import { mockResult, type Exam } from "@/lib/mock-data";
+import type { Exam } from "@/lib/mock-data";
+import type { Result } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 export function ResultView({
   exam,
   participantName,
+  result,
 }: {
   exam: Exam;
   participantName: string;
+  result: Result;
 }) {
-  const { results } = useExamStore();
-  const result = results[exam.slug] ?? {
-    ...mockResult,
-    slug: exam.slug,
-    passingGrade: exam.passingGrade,
-  };
 
   const passingPercent = (result.passingGrade / result.maxScore) * 100;
   const scorePercent = (result.score / result.maxScore) * 100;
@@ -36,9 +32,11 @@ export function ResultView({
     },
     { label: "Total Soal", value: `${result.total} soal` },
     { label: "Jumlah Benar", value: `${result.correct} soal` },
+    { label: "Jumlah Bernilai Parsial", value: `${result.partial} soal` },
+    { label: "Tidak Dijawab", value: `${result.unanswered} soal` },
     {
       label: "Jumlah Salah",
-      value: `${result.wrong} soal${result.unanswered ? ` (${result.unanswered} tidak dijawab)` : ""}`,
+      value: `${result.wrong} soal`,
     },
     { label: "Passing Grade", value: String(result.passingGrade) },
     { label: "Nilai Akhir", value: String(result.score) },
@@ -184,6 +182,12 @@ export function ResultView({
         </dl>
       </section>
 
+      <section className="rounded-xl border bg-card p-6">
+        <h2 className="mb-4 font-bold">Capaian per Kategori</h2>
+        <div className="grid gap-4 sm:grid-cols-3">
+          {result.categoryScores.map(category => <div key={category.code} className="rounded-lg bg-muted p-4"><p className="text-sm font-semibold">{category.code}</p><p className="mt-2 font-mono text-xl font-bold">{category.score} / {category.max}</p><p className="mt-1 text-xs text-muted-foreground">{category.max ? (category.score / category.max * 100).toFixed(1) : 0}% dari nilai maksimum</p></div>)}
+        </div>
+      </section>
       <div className="flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
         <Link
           href="/dashboard"

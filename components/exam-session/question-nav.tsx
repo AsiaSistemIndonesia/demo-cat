@@ -1,6 +1,6 @@
 import { Check, Send } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import type { ExamQuestion } from '@/lib/exam-engine'
+import type { PublicQuestion as ExamQuestion } from '@/lib/types'
 import { cn } from '@/lib/utils'
 
 export function QuestionNav({
@@ -35,6 +35,7 @@ export function QuestionNav({
             <li key={q.key}>
               <button
                 type="button"
+                disabled={disabled}
                 onClick={() => onSelect(i)}
                 aria-current={isCurrent ? 'step' : undefined}
                 aria-label={`Soal ${i + 1}${isAnswered ? ', sudah dijawab' : ', belum dijawab'}`}

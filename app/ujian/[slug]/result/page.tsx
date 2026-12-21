@@ -1,24 +1,7 @@
-import { notFound } from 'next/navigation'
-import { AppHeader } from '@/components/app-header'
-import { ResultView } from '@/components/result/result-view'
-import { getExam } from '@/lib/mock-data'
-import { getParticipant } from "@/lib/session";
-
-export async function generateMetadata({ params }: PageProps<'/ujian/[slug]/result'>) {
-  const { slug } = await params
-  return { title: `Hasil ${getExam(slug)?.title ?? 'Ujian'} — CAT SIM JF` }
-}
-
-export default async function ResultPage({ params }: PageProps<'/ujian/[slug]/result'>) {
-  const { slug } = await params
-  const exam = getExam(slug)
-  if (!exam) notFound()
-
-  const participant = await getParticipant()
-  return (
-    <div className="min-h-dvh">
-      <AppHeader participant={participant} />
-      <ResultView exam={exam} participantName={participant.name} />
-    </div>
-  )
-}
+import Link from 'next/link';
+import { AppShell } from '@/components/app-shell';
+import { ResultView } from '@/components/result/result-view';
+import { loadExam } from '@/lib/participant-pages';
+import { participantResult } from '@/lib/repository';
+export const metadata = { title: 'Hasil Ujian — CAT SIM JF' };
+export default async function Page({ params }: { params: Promise<{ slug: string }> }) { const { participant, exam } = await loadExam((await params).slug); const { result } = participantResult(participant.id, exam.slug); return <AppShell user={participant}>{result ? <ResultView exam={exam} result={result} participantName={participant.name} /> : <main className="mx-auto max-w-4xl space-y-4 p-8"><h1 className="text-2xl font-bold">Hasil belum tersedia</h1><p className="text-sm text-muted-foreground">Ujian belum diselesaikan atau hasil belum dipublikasikan oleh panitia.</p><Link href="/dashboard" className="text-primary underline">Kembali ke daftar ujian</Link></main>}</AppShell>; }

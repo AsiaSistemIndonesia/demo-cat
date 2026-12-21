@@ -1,49 +1,19 @@
-import { NextResponse } from "next/server";
-import fs from "fs/promises";
-import path from "path";
-
+import { NextResponse } from 'next/server';
+import { randomBytes, randomUUID } from 'node:crypto';
+import { hashPassword } from '@/lib/password';
+import { changeStore } from '@/lib/json-store';
+import { apiError, checkOrigin, readBody } from '@/lib/api';
+import { check, text } from '@/lib/validation';
 export async function POST(request: Request) {
   try {
-    const data = await request.json();
-    const filePath = path.join(process.cwd(), "data", "participants.json");
-
-    // Ensure directory exists
-    await fs.mkdir(path.dirname(filePath), { recursive: true });
-
-    let participants = [];
-    try {
-      const fileData = await fs.readFile(filePath, "utf-8");
-      participants = JSON.parse(fileData);
-    } catch (e) {
-      // File doesn't exist yet or invalid JSON, start with empty array
-    }
-
-    // Create new participant with generated email and password
-    const normalizedName = data.name.trim().toLowerCase().replace(/\s+/g, ".");
-    const generatedEmail = `${normalizedName}@cat.go.id`;
-    const generatedPassword = Math.random().toString(36).slice(-8); // Random 8 chars
-
-    const newParticipant = {
-      ...data,
-      username: normalizedName,
-      email: generatedEmail,
-      password: generatedPassword,
-      id: data.id || `PST-${Date.now()}`,
-    };
-
-    participants.push(newParticipant);
-
-    await fs.writeFile(filePath, JSON.stringify(participants, null, 2));
-
-    return NextResponse.json({
-      success: true,
-      message: `Pendaftaran berhasil! Simpan kredensial ini untuk login - Email: ${generatedEmail}, Password: ${generatedPassword}`,
+    checkOrigin(request); const input = await readBody(request);
+    const name = text(input.name, 'Nama', 3, 150), nip = text(input.nip, 'NIP', 18, 18); check(/^\d{18}$/.test(nip), 'NIP harus 18 digit');
+    const password = randomBytes(12).toString('base64url'), email = `${nip}@cat.go.id`;
+    const optional = (key: string) => input[key] == null ? '' : text(input[key], key, 0, 200);
+    changeStore(s => {
+      check(!s.users.some(u => u.email === email), 'NIP sudah terdaftar');
+      s.users.push({ id: `PST-${randomUUID()}`, name, nip, username: nip, email, role: 'peserta', passwordHash: hashPassword(password), institution: optional('institution') || '-', tempatLahir: optional('tempatLahir'), tglLahir: optional('tglLahir'), tmt: optional('tmt'), noHp: optional('noHp') });
     });
-  } catch (error) {
-    console.error("Error saving participant:", error);
-    return NextResponse.json(
-      { success: false, error: "Gagal menyimpan data" },
-      { status: 500 },
-    );
-  }
+    return NextResponse.json({ success: true, message: `Pendaftaran berhasil! Simpan kredensial ini — Email: ${email}, Kata sandi: ${password}` });
+  } catch (error) { return apiError(error); }
 }

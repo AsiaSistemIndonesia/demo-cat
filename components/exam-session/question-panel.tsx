@@ -9,7 +9,7 @@ import {
 } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import type { ExamQuestion } from '@/lib/exam-engine'
+import type { PublicQuestion as ExamQuestion } from '@/lib/types'
 import type { Category } from '@/lib/mock-data'
 import { cn } from '@/lib/utils'
 
@@ -114,12 +114,12 @@ export function QuestionPanel({
 
       <div className="flex flex-col-reverse gap-3 border-t bg-muted/60 px-5 py-4 sm:flex-row sm:items-center sm:justify-between md:px-8">
         <div className="flex gap-2">
-          <Button variant="outline" size="lg" className="h-10" onClick={onPrev} disabled={index === 0}>
+          <Button variant="outline" size="lg" className="h-10" onClick={onPrev} disabled={disabled || index === 0}>
             <ChevronLeft />
             Sebelumnya
           </Button>
           {!isLast && (
-            <Button variant="ghost" size="lg" className="h-10" onClick={onSkip}>
+            <Button variant="ghost" size="lg" className="h-10" onClick={onSkip} disabled={disabled}>
               Lewati
               <SkipForward />
             </Button>
