@@ -26,7 +26,7 @@ Contoh paket pertama (ambang demo 100, kode `UKOM-DEMO-2026`): `peserta003@cat.d
 5. Submit ujian, lalu lihat hasil di kedua role. Detail admin memuat jawaban, nilai per kategori, dan ekspor CSV sesuai filter. Publikasi hasil dapat diatur pada paket.
 6. Tombol menu navbar menampilkan/menyembunyikan sidebar desktop. Pada mobile, menu menjadi drawer dengan overlay, Escape, dan pengelolaan fokus bawaan dialog browser.
 
-Paket **[DEMO] UKOM Hasil & Pengawasan** memuat 12 contoh hasil ujian (lulus dan tidak lulus) serta 4 sesi pengawasan. Filter hasil memakai dropdown peserta, paket, instansi, dan status; rentang tanggal tetap tersedia. Detail hasil memuat jawaban dan skor yang dihitung konsisten dari snapshot soal.
+Paket **[DEMO] UKOM Hasil & Pengawasan** memuat 12 contoh hasil ujian (lulus dan tidak lulus) serta 4 sesi pengawasan. Filter Analisis Hasil hanya menggunakan teks bebas nama/kode ujian atau asesmen dan dropdown kelulusan. Filter peserta, instansi, serta rentang tanggal sudah dihilangkan. Detail hasil memuat jawaban dan skor yang dihitung konsisten dari snapshot soal.
 
 Pada **Modul Pengawasan**, sesi aktif ditempatkan di awal: 3 peserta terhubung dan 1 koneksi terputus. Tekan **Pantau** untuk melihat progres, sisa waktu, peta jawaban tersimpan, timeline aktivitas, dan catatan pengawas. Sesi simulasi bertanda demo menggunakan siklus waktu berulang dan diperbarui saat polling agar tetap bisa dicoba kapan pun halaman dibuka. Sesi nyata tetap mengikuti deadline sebenarnya.
 

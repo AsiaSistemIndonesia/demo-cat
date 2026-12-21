@@ -15,6 +15,10 @@ Card Ruang Administrator di sidebar dihapus. Identitas produk, judul halaman, na
 
 ## Bank soal dan Excel
 
+Modal soal memakai dropdown jenis asesmen, materi/kategori, serta subkategori yang mengikuti katalog klasifikasi. Parameter soal ditampilkan sebagai dropdown Daya Pembeda (Rendah/Sedang/Tinggi), Tingkat Kesulitan (Mudah/Sedang/Sulit), dan Model Penilaian (Dikotomis/Berbobot). Preset demo menerjemahkan daya pembeda ke a=0,6/1,2/1,8 dan kesulitan ke b=-1/0/1; c yang sudah ada dipertahankan (default 0,2). Angka terkalibrasi pada soal lama tidak diubah hanya karena modal dibuka. Model berbobot tidak memakai parameter 3PL.
+
+Filter Analisis Hasil menggunakan dua field: teks bebas nama/kode ujian/asesmen dan dropdown kelulusan. Publikasi memerlukan pencarian yang mengidentifikasi satu ujian; tidak ada filter peserta, instansi, atau tanggal.
+
 - Status: Draft, Menunggu Validasi, Disetujui, Ditolak, Aktif, Tidak Aktif; arsip digunakan untuk penghapusan tanpa menghilangkan snapshot historis.
 - Hanya soal aktif dengan struktur jawaban valid yang dapat dipakai pada pelaksanaan baru. Soal pending/disetujui tetapi belum aktif tidak dapat dipublikasikan sebagai bank pelaksanaan.
 - Template Excel: tombol **Unduh Template Excel (.xlsx)** pada tab Tambah & Impor Excel. Impor membaca sheet pertama, shared strings / inline strings / nilai numerik. Formula, macro, format `.xls` lama, dan workbook kompleks bukan cakupan impor demo.

@@ -41,7 +41,7 @@ async function login(email, password) {
   assert.equal(demoLive.filter(a => data.updatedAt - a.lastSeen <= 45000).length, 3); checks++;
   const previousResult = await request('/admin/hasil-ujian', admin.cookie); assert.equal(previousResult.status, 307); checks++;
   const resultHtml = await (await request('/admin/analisis-hasil', admin.cookie)).text();
-  assert.ok(resultHtml.includes('Semua peserta')); assert.ok(!resultHtml.includes('placeholder="Cari nama / judul / NIP"')); checks++;
+  assert.ok(resultHtml.includes('placeholder="Nama atau kode ujian / asesmen"')); assert.ok(resultHtml.includes('Kelulusan')); assert.ok(!resultHtml.includes('type="date"')); assert.ok(!resultHtml.includes('Semua peserta')); assert.ok(!resultHtml.includes('Semua instansi')); checks++;
   const monitoringHtml = await (await request('/admin/pengawasan', admin.cookie)).text(); assert.ok(monitoringHtml.includes('Mulai Monitoring')); checks++;
   const template = await request('/api/demo/admin/question-template', admin.cookie); await expectStatus(template, 200);
   assert.ok(template.headers.get('content-type').includes('spreadsheetml')); checks++;
