@@ -4,9 +4,10 @@ import { defaultAssignmentRule } from './eligibility';
 import { seedDemoActivity } from './demo-activity';
 import { seedParticipantDemo } from './demo-participant';
 import { migrateAcat } from './acat-migration';
+import { defaultRoleAccess } from './menu-access';
 
 export function upgradeDemo(store: Store) {
-  if ((store.demoRevision ?? 0) >= 5) return false;
+  if ((store.demoRevision ?? 0) >= 6) return false;
   const ids = new Set(store.users.map(u => u.id)), emails = new Set(store.users.map(u => u.email));
   for (const user of dummyAccounts as Account[]) {
     if (!ids.has(user.id) && !emails.has(user.email)) store.users.push(structuredClone(user));
@@ -27,6 +28,7 @@ export function upgradeDemo(store: Store) {
   seedDemoActivity(store);
   seedParticipantDemo(store);
   migrateAcat(store);
-  store.demoRevision = 5;
+  store.roleAccess ??= defaultRoleAccess();
+  store.demoRevision = 6;
   return true;
 }

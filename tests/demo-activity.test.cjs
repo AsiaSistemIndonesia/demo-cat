@@ -45,7 +45,7 @@ test('activity migration is idempotent and preserves existing work', () => {
   const store = seed(); store.demoRevision = 2;
   const real = structuredClone(store.attempts[0]); real.id = 'EXISTING-RESULT'; real.isDemo = false; store.attempts.push(real);
   const count = store.attempts.length;
-  assert.equal(upgradeDemo(store), true); assert.equal(store.demoRevision, 5); assert.equal(store.attempts.length, count);
+  assert.equal(upgradeDemo(store), true); assert.equal(store.demoRevision, 6); assert.equal(store.attempts.length, count);
   seedDemoActivity(store); assert.equal(store.attempts.length, count);
   assert.deepEqual(store.attempts.find(a => a.id === real.id), real);
 });

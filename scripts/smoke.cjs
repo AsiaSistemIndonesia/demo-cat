@@ -23,10 +23,45 @@ async function login(email, password) {
   assert.equal(admin.data.redirectTo, '/admin/dashboard'); assert.equal(participant.data.redirectTo, '/dashboard'); checks++;
   await expectStatus(await request('/api/demo/admin/data', participant.cookie), 403);
   const wrongRole = await request('/admin/dashboard', participant.cookie); assert.equal(wrongRole.status, 307); assert.equal(wrongRole.headers.get('location'), '/dashboard'); checks++;
-  for (const module of ['dashboard', 'bank-soal', 'paket-ujian', 'manajemen-ujian', 'analisis-hasil', 'pengawasan']) {
+  for (const module of ['dashboard', 'bank-soal', 'paket-ujian', 'manajemen-ujian', 'analisis-hasil', 'pengawasan', 'user-management']) {
     const response = await request('/admin/' + module, admin.cookie); await expectStatus(response, 200);
     const html = await response.text(); assert.ok(html.includes('app-sidebar')); assert.ok(html.includes('A-CAT Intelligence')); assert.ok(!html.includes('Ruang Administrator')); checks++;
   }
+  const managementHtml = await (await request('/admin/user-management', admin.cookie)).text();
+  assert.ok(managementHtml.includes('Hak Akses Role') && managementHtml.includes('Audit Trail')); checks++;
+  await expectStatus(await request('/api/demo/admin/access-management', participant.cookie), 403);
+  await expectStatus(await request('/api/demo/admin/audit-trail', participant.cookie), 403);
+  await expectStatus(await request('/api/demo/admin/role-access', participant.cookie, { roleId: 'admin', version: 1, menus: ['user-management'] }), 403);
+  const config = await (await request('/api/demo/admin/access-management', admin.cookie)).json();
+  const adminRole = config.roles.find(r => r.id === 'admin');
+  assert.equal(adminRole.menus.length, 7); checks++;
+  await expectStatus(await request('/api/demo/admin/role-create', admin.cookie, { id: 'pengawas-http', name: 'Pengawas HTTP' }), 200);
+  await expectStatus(await request('/api/demo/admin/role-access', admin.cookie, { roleId: 'pengawas-http', version: 1, menus: ['pengawasan'] }), 200);
+  await expectStatus(await request('/api/demo/admin/role-access', admin.cookie, { roleId: 'admin', version: adminRole.version, menus: ['dashboard'] }), 400);
+  await expectStatus(await request('/api/demo/admin/role-access', admin.cookie, { roleId: 'admin', version: adminRole.version, menus: ['dashboard', 'user-management'] }), 200);
+  await expectStatus(await request('/api/demo/admin/data?menu=bank-soal', admin.cookie), 403);
+  await expectStatus(await request('/api/demo/admin/questions', admin.cookie, { data: {}, create: true }), 403);
+  await expectStatus(await request('/api/demo/admin/question-template', admin.cookie), 403);
+  const deniedPage = await request('/admin/bank-soal', admin.cookie);
+  // Next can emit a streamed redirect after the parent layout has started its response.
+  if (deniedPage.status === 307) assert.ok(deniedPage.headers.get('location').startsWith('/akses-ditolak'));
+  else { assert.equal(deniedPage.status, 200); assert.ok((await deniedPage.text()).includes('NEXT_REDIRECT;replace;/akses-ditolak?menu=bank-soal')); }
+  checks++;
+  const limitedHtml = await (await request('/admin/dashboard', admin.cookie)).text();
+  assert.ok(!limitedHtml.includes('href="/admin/bank-soal"')); assert.ok(limitedHtml.includes('href="/admin/user-management"')); checks++;
+  const limitedData = await (await request('/api/demo/admin/data', admin.cookie)).json();
+  assert.ok(limitedData.questions.every(q => !q.text && !q.options.length)); checks++;
+  await expectStatus(await request('/api/demo/admin/role-access', admin.cookie, { roleId: 'admin', version: adminRole.version, menus: adminRole.menus }), 409);
+  await expectStatus(await request('/api/demo/admin/role-access', admin.cookie, { roleId: 'admin', version: adminRole.version + 1, menus: adminRole.menus }), 200);
+  const audit = await (await request('/api/demo/admin/audit-trail?search=Pengawas%20HTTP', admin.cookie)).json();
+  assert.ok(audit.total >= 2 && audit.entries.every(e => e.actorName && e.actorRole === 'admin')); checks++;
+  const participantRole = config.roles.find(r => r.id === 'peserta');
+  await expectStatus(await request('/api/demo/admin/role-access', admin.cookie, { roleId: 'peserta', version: participantRole.version, menus: ['participant-results'] }), 200);
+  await expectStatus(await request('/api/demo/exams', participant.cookie), 403);
+  await expectStatus(await request('/hasil-ujian', participant.cookie), 200);
+  const resultsOnly = await login('saeful.assegaf@cat.go.id', JSON.parse(fs.readFileSync('data/participants.json', 'utf8')).find(u => u.email === 'saeful.assegaf@cat.go.id').password);
+  assert.equal(resultsOnly.data.redirectTo, '/hasil-ujian'); checks++;
+  await expectStatus(await request('/api/demo/admin/role-access', admin.cookie, { roleId: 'peserta', version: participantRole.version + 1, menus: participantRole.menus }), 200);
   const dashboard = await request('/dashboard', participant.cookie); await expectStatus(dashboard, 200); assert.ok((await dashboard.text()).includes('Hasil Ujian Saya')); checks++;
   const saefulExams = await (await request('/api/demo/exams', participant.cookie)).json();
   assert.ok(saefulExams.some(p => p.slug === 'demo-latihan-ukom-saeful-assegaf' && p.status === 'tersedia')); checks++;
@@ -99,5 +134,5 @@ async function login(email, password) {
   await expectStatus(await request('/api/register', null, { name: 'Registrasi Uji HTTP', nip, role: 'admin', creditPoints: 999, ukomInvitations: [original.assignmentRule.ukomId] }), 200);
   const after = await (await request('/api/demo/admin/data', admin.cookie)).json(); assert.equal(after.participants.find(u => u.nip === nip).role, 'peserta'); checks++;
   assert.equal(after.participants.find(u => u.nip === nip).creditPoints, undefined); assert.equal(after.participants.find(u => u.nip === nip).ukomInvitations, undefined); checks++;
-  console.log(`Lulus ${checks} pemeriksaan HTTP: autentikasi, enam menu admin, Excel, paket/ujian terpisah, adaptive, token, pengawasan, publikasi, dan antrean SI-JFI.`);
+  console.log(`Lulus ${checks} pemeriksaan HTTP: autentikasi, tujuh menu admin, hak akses role, audit trail, Excel, paket/ujian terpisah, adaptive, token, pengawasan, publikasi, dan antrean SI-JFI.`);
 })().catch(error => { console.error(error); process.exitCode = 1; });

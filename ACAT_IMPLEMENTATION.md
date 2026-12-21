@@ -57,4 +57,14 @@ JSON lokal disimpan di `data/runtime/store.json`. Di Vercel, `/tmp` tetap sement
 
 Pemeriksaan: `npm run typecheck`, `npm test`, `npm run build`, dan `node scripts/smoke.cjs` pada server pengujian terisolasi. Template XLSX juga diverifikasi menggunakan parser ZIP/XML independen. Belum ada pengujian visual interaktif desktop/mobile atau koneksi nyata SI-JFI dalam lingkungan ini.
 
-Hasil pemeriksaan implementasi ini: 40 tes domain dan 90 pemeriksaan HTTP lulus, TypeScript serta build produksi berhasil.
+Hasil pemeriksaan implementasi ini: 46 tes domain dan 117 pemeriksaan HTTP lulus, TypeScript serta build produksi berhasil.
+
+## User Management dan hak akses role
+
+Menu `/admin/user-management` memiliki tab Hak Akses Role dan Audit Trail. Pengaturan menggunakan checkbox menu untuk masing-masing role; identitas akun tetap terpisah dari pengelolaan hak akses. Administrator mendapat seluruh tujuh menu admin, peserta mendapat Daftar Ujian dan Hasil Ujian Saya. Role SSO tambahan dapat didaftarkan dengan akses awal kosong. Integrasi autentikasi SSO yang sesungguhnya belum diimplementasikan.
+
+`Store.roleAccess` menyimpan kode role, lingkup, daftar menu, versi, waktu pembaruan, dan pelaku. Migrasi revisi 6 menambahkan konfigurasi bawaan tanpa mereset data lama atau konfigurasi akses yang sudah ada. Penyimpanan memakai JSON dengan batasan demo Vercel yang sama. Penyimpanan versi lama ditolak dengan HTTP 409 untuk menghindari penimpaan perubahan dari admin lain. Admin tidak dapat mencabut akses User Management dari role admin.
+
+Sidebar, tujuan setelah login, halaman admin/peserta, template Excel, dan endpoint mutasi memeriksa izin menu. Endpoint data admin menerima `?menu=...` dan membatasi respons sesuai kebutuhan menu, termasuk menghilangkan kunci soal dan pool adaptif dari data pengawasan. Role tanpa konfigurasi tidak memperoleh akses. Pemetaan menu dan dependensi baca berada pada `lib/menu-access.ts` dan `lib/access-data.ts`.
+
+Audit Trail hanya dapat dibaca oleh role berizin User Management. Tersedia filter pelaku/aktivitas, paginasi, dan detail perubahan role dengan akses sebelum/sesudah. Riwayat administrasi yang sudah ada tetap ditampilkan. Tidak ada fitur membuat akun, mengubah kata sandi, atau memasangkan role ke akun dalam modul ini.

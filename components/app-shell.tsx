@@ -10,6 +10,7 @@ import {
   LogOut,
   Menu,
   Monitor,
+  UsersRound,
   X,
 } from "lucide-react";
 import { BrandLogo } from "./brand-logo";
@@ -17,22 +18,8 @@ import { LiveClock } from "./live-clock";
 import { Button } from "./ui/button";
 import type { User } from "@/lib/types";
 import { cn } from "@/lib/utils";
-const adminMenus = [
-  { href: "/admin/dashboard", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/admin/bank-soal", label: "Bank Soal", icon: BookOpen },
-  {
-    href: "/admin/paket-ujian",
-    label: "Manajemen Paket Ujian",
-    icon: ClipboardList,
-  },
-  { href: "/admin/manajemen-ujian", label: "Manajemen Ujian", icon: ClipboardList },
-  { href: "/admin/analisis-hasil", label: "Analisis Hasil", icon: Award },
-  { href: "/admin/pengawasan", label: "Monitoring dan Pengawasan", icon: Monitor },
-];
-const participantMenus = [
-  { href: "/dashboard", label: "Daftar Ujian", icon: ClipboardList },
-  { href: "/hasil-ujian", label: "Hasil Ujian Saya", icon: Award },
-];
+import { menuCatalog, menusForRole, landingPath } from '@/lib/menu-access';
+const icons = { dashboard: LayoutDashboard, 'bank-soal': BookOpen, 'paket-ujian': ClipboardList, 'manajemen-ujian': ClipboardList, 'analisis-hasil': Award, pengawasan: Monitor, 'user-management': UsersRound, 'participant-exams': ClipboardList, 'participant-results': Award };
 export function AppShell({
   user,
   children,
@@ -42,6 +29,9 @@ export function AppShell({
 }) {
   const pathname = usePathname(),
     router = useRouter();
+  const allowedMenus = user.allowedMenus ?? menusForRole({}, user.role);
+  const visibleMenus = menuCatalog.filter(menu => allowedMenus.includes(menu.id));
+  const home = landingPath(allowedMenus);
   const [desktopOpen, setDesktopOpen] = useState(true),
     [mobile, setMobile] = useState(false),
     [mobileOpen, setMobileOpen] = useState(false);
@@ -112,8 +102,9 @@ export function AppShell({
         aria-label={`Navigasi ${user.role}`}
         className="flex flex-col gap-1.5"
       >
-        {(user.role === "admin" ? adminMenus : participantMenus).map(
-          ({ href, label, icon: Icon }) => {
+        {visibleMenus.map(
+          ({ id, href, label }) => {
+            const Icon = icons[id];
             const active = pathname === href || pathname.startsWith(href + "/");
             return (
               <Link
@@ -157,7 +148,7 @@ export function AppShell({
               <Menu className="size-5" />
             </Button>
             <Link
-              href={user.role === "admin" ? "/admin/dashboard" : "/dashboard"}
+              href={home}
               aria-label="A-CAT Intelligence Dashboard"
             >
               <BrandLogo showSubtitle={false} />

@@ -1,6 +1,10 @@
 import type { BankQuestion, Exam, ExamResult, Participant } from './mock-data';
-export type Role = 'admin' | 'peserta';
-export type User = Omit<Participant, 'password'> & { email: string; role: Role; creditPoints?: number; ukomInvitations?: string[] };
+export type Role = string;
+export type MenuId = 'dashboard' | 'bank-soal' | 'paket-ujian' | 'manajemen-ujian' | 'analisis-hasil' | 'pengawasan' | 'user-management' | 'participant-exams' | 'participant-results';
+export type AdminMenuId = Exclude<MenuId, 'participant-exams' | 'participant-results'>;
+export type RoleAccess = { id: string; name: string; description: string; scope: 'admin' | 'participant'; menus: MenuId[]; version: number; updatedAt: number; updatedBy: string };
+export type AuditEntry = { id: string; userId: string; action: string; at: number; module?: string; actorRole?: string; subjectRole?: string; before?: MenuId[]; after?: MenuId[] };
+export type User = Omit<Participant, 'password'> & { email: string; role: Role; creditPoints?: number; ukomInvitations?: string[]; allowedMenus?: MenuId[] };
 export type Account = User & { passwordHash: string };
 export type Difficulty = 'mudah' | 'sedang' | 'sulit';
 export type QuestionStatus = 'draft' | 'menunggu-validasi' | 'disetujui' | 'ditolak' | 'aktif' | 'tidak-aktif' | 'arsip';
@@ -18,7 +22,7 @@ export type PublicExam = Exam & { fullscreen: boolean; resultsPublished: boolean
 export type PublicAttempt = Omit<Attempt, 'exam' | 'questions' | 'lease' | 'leaseUntil' | 'adaptiveState'> & { exam: PublicExam; questions: PublicQuestion[]; serverNow: number; adaptive?: { theta: number; se: number; minQuestions: number; maxQuestions: number }; warnings?: { id: string; message: string; at: number }[] };
 export type MonitorEvent = { id: string; attemptId: string; kind: string; at: number; message?: string; adminId?: string };
 export type Review = { attemptId: string; note: string; reviewed: boolean; updatedAt: number; adminId: string };
-export type Store = { version: 1; demoRevision?: number; users: Account[]; questions: Question[]; packages: Package[]; attempts: Attempt[]; events: MonitorEvent[]; reviews: Review[]; audit: { id: string; userId: string; action: string; at: number }[]; revokedSessions: string[]; blueprints?: TestPackage[]; classifications?: QuestionClassification[]; syncJobs?: { id: string; slug: string; status: 'queued' | 'sent' | 'failed'; at: number; message: string; payload: unknown }[] };
+export type Store = { version: 1; demoRevision?: number; users: Account[]; questions: Question[]; packages: Package[]; attempts: Attempt[]; events: MonitorEvent[]; reviews: Review[]; audit: AuditEntry[]; revokedSessions: string[]; blueprints?: TestPackage[]; classifications?: QuestionClassification[]; syncJobs?: { id: string; slug: string; status: 'queued' | 'sent' | 'failed'; at: number; message: string; payload: unknown }[]; roleAccess?: RoleAccess[] };
 export type AdminData = Omit<Store, 'users' | 'revokedSessions' | 'version'> & { participants: User[]; updatedAt: number };
 export const categoryNames: Record<string, string> = { TWK: 'Tes Wawasan Kebangsaan', TIU: 'Tes Intelegensi Umum', TKP: 'Tes Karakteristik Pribadi' };
 export function publicUser({ passwordHash: _passwordHash, ...user }: Account): User { return user; }

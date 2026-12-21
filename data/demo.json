@@ -16519,7 +16519,7 @@
     }
   ],
   "revokedSessions": [],
-  "demoRevision": 5,
+  "demoRevision": 6,
   "blueprints": [
     {
       "id": "PKT-tes-pengangkatan-ahli-pertama",
@@ -16834,5 +16834,38 @@
       "classification": "Kompetensi Dasar"
     }
   ],
-  "syncJobs": []
+  "syncJobs": [],
+  "roleAccess": [
+    {
+      "id": "admin",
+      "name": "Administrator",
+      "description": "Administrator aplikasi A-CAT Intelligence.",
+      "scope": "admin",
+      "menus": [
+        "dashboard",
+        "bank-soal",
+        "paket-ujian",
+        "manajemen-ujian",
+        "analisis-hasil",
+        "pengawasan",
+        "user-management"
+      ],
+      "version": 1,
+      "updatedAt": 1797854111387,
+      "updatedBy": "system"
+    },
+    {
+      "id": "peserta",
+      "name": "Peserta Ujian",
+      "description": "Akun peserta yang identitas dan role-nya akan berasal dari SSO.",
+      "scope": "participant",
+      "menus": [
+        "participant-exams",
+        "participant-results"
+      ],
+      "version": 1,
+      "updatedAt": 1797854111387,
+      "updatedBy": "system"
+    }
+  ]
 }

@@ -19,7 +19,7 @@ Contoh paket pertama (ambang demo 100, kode `UKOM-DEMO-2026`): `peserta003@cat.d
 
 ## Alur mencoba
 
-1. Login admin untuk membuka Dashboard, Bank Soal, Manajemen Paket Ujian, Manajemen Ujian, Analisis Hasil, serta Monitoring dan Pengawasan. Panduan lengkap fitur baru ada di `ACAT_IMPLEMENTATION.md`.
+1. Login admin untuk membuka Dashboard, Bank Soal, Manajemen Paket Ujian, Manajemen Ujian, Analisis Hasil, Monitoring dan Pengawasan, serta User Management. Panduan lengkap fitur baru ada di `ACAT_IMPLEMENTATION.md`.
 2. Paket pertama sudah dipublikasikan, berisi 15 soal unik, dan otomatis tersedia bagi peserta yang memenuhi angka kredit minimum **serta** mendapat undangan sesuai kode ukom. Paket lainnya berupa draft.
 3. Gunakan browser/profil terpisah untuk login sebagai Saeful Assegaf. Buka paket latihan, lalu mulai sesi ujian. Menu Hasil Ujian Saya sudah memuat riwayat hasil dan sertifikat demo.
 4. Simpan jawaban; admin dapat menekan Perbarui atau menunggu polling 10 detik pada pengawasan. Pindah tab akan menambahkan indikator aktivitas.
@@ -31,6 +31,14 @@ Paket **[DEMO] UKOM Hasil & Pengawasan** memuat 12 contoh hasil ujian (lulus dan
 Pada **Modul Pengawasan**, sesi aktif ditempatkan di awal: 3 peserta terhubung dan 1 koneksi terputus. Tekan **Pantau** untuk melihat progres, sisa waktu, peta jawaban tersimpan, timeline aktivitas, dan catatan pengawas. Sesi simulasi bertanda demo menggunakan siklus waktu berulang dan diperbarui saat polling agar tetap bisa dicoba kapan pun halaman dibuka. Sesi nyata tetap mengikuti deadline sebenarnya.
 
 Data pengawasan berulang menggunakan akun dummy dan paket khusus. Riwayat Saeful juga diberi label demo; paket latihan Saeful tetap interaktif dan mengikuti timer biasa. Sesi pengawasan simulasi hanya untuk dilihat, tidak dapat diambil alih sebagai sesi ujian biasa. Data runtime lama dimigrasikan tanpa menghapus hasil/catatan yang sudah ada.
+
+## Hak akses role dan Audit Trail
+
+Buka **User Management → Hak Akses Role**, pilih role, centang menu yang boleh diakses, lalu tekan **Simpan Hak Akses**. Administrator secara bawaan dapat membuka seluruh tujuh menu admin. Peserta memiliki checkbox **Daftar Ujian** dan **Hasil Ujian Saya**. Akses User Management milik role admin tetap aktif agar pengaturan tidak terkunci.
+
+**Tambah Role SSO** mendaftarkan kode role seperti `pengawas`; role baru belum memiliki akses sampai checkbox menu disimpan. Ini hanya pemetaan hak akses, tidak membuat atau mengubah akun, kata sandi, maupun penugasan role ke orang tertentu. Integrasi login SSO sebenarnya belum terpasang; demo tetap memakai akun yang sudah tersedia.
+
+Tab **Audit Trail** menampilkan aktivitas, waktu, pelaku, role, filter, dan paginasi. Detail perubahan hak akses memuat menu sebelum dan sesudah perubahan. Hak akses disimpan pada JSON runtime, diperiksa pada halaman dan API, serta menentukan menu sidebar dan halaman tujuan login. Role yang belum dikenali atau tanpa izin diarahkan ke halaman akses tidak tersedia.
 
 ## Kelayakan dan penugasan otomatis
 

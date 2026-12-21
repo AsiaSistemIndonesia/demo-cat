@@ -27,7 +27,7 @@ function execution(b, extra = {}) {
     assignmentRule: { ukomId: 'UKOM-DEMO-2026', minimumCredit: 100 }, publication: 'published', shuffle: false, fullscreen: false, ...extra }, 'admin', true);
 }
 test('migration creates question metadata, independent packages, and scheduled/adaptive demo assessments', () => {
-  const s = readStore(); assert.equal(s.demoRevision, 5);
+  const s = readStore(); assert.equal(s.demoRevision, 6);
   assert.ok(s.questions.every(q => q.createdAt && q.difficulty && q.assessmentType));
   assert.ok(s.blueprints.length > 0 && s.classifications.length > 0);
   assert.ok(s.packages.some(p => p.startsAt > Date.now()));
