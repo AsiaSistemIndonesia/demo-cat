@@ -124,6 +124,11 @@ function BlueprintEditor({
       updatedAt: Date.now(),
     },
   );
+  const [questionCount, setQuestionCount] = useState(
+    initial?.adaptive.enabled
+      ? initial.adaptive.maxQuestions
+      : initial?.questionIds.length || defaultAdaptive.maxQuestions,
+  );
   const [search, setSearch] = useState(""),
     [error, setError] = useState(""),
     [busy, setBusy] = useState(false),
@@ -163,9 +168,24 @@ function BlueprintEditor({
   }
   async function submit(e: React.FormEvent) {
     e.preventDefault();
+    if (!b.adaptive.enabled && b.questionIds.length !== questionCount) {
+      setError(`Pilih tepat ${questionCount} soal pada komposisi paket.`);
+      return;
+    }
     setBusy(true);
     try {
-      await run("blueprints", { data: b, create: !initial });
+      await run("blueprints", {
+        data: {
+          ...b,
+          adaptive: {
+            ...b.adaptive,
+            minQuestions: questionCount,
+            maxQuestions: questionCount,
+            stopping: "length",
+          },
+        },
+        create: !initial,
+      });
       close();
     } catch (e) {
       setError((e as Error).message);
@@ -184,7 +204,6 @@ function BlueprintEditor({
             [
               ["code", "Kode paket"],
               ["title", "Nama paket"],
-              ["assessmentType", "Jenis asesmen"],
               ["level", "Jenjang jabatan"],
             ] as const
           ).map(([key, label]) => (
@@ -223,42 +242,15 @@ function BlueprintEditor({
               }
             />
           </Field>
-          <Field label="Minimum soal">
+          <Field label="Jumlah soal">
             <input
               type="number"
               min={1}
               max={500}
               required
               className={fieldClass}
-              value={b.adaptive.minQuestions}
-              onChange={(e) =>
-                setB({
-                  ...b,
-                  adaptive: {
-                    ...b.adaptive,
-                    minQuestions: Number(e.target.value),
-                  },
-                })
-              }
-            />
-          </Field>
-          <Field label="Maksimum soal">
-            <input
-              type="number"
-              min={b.adaptive.minQuestions}
-              max={500}
-              required
-              className={fieldClass}
-              value={b.adaptive.maxQuestions}
-              onChange={(e) =>
-                setB({
-                  ...b,
-                  adaptive: {
-                    ...b.adaptive,
-                    maxQuestions: Number(e.target.value),
-                  },
-                })
-              }
+              value={questionCount}
+              onChange={(e) => setQuestionCount(Number(e.target.value))}
             />
           </Field>
         </div>
@@ -293,14 +285,17 @@ function BlueprintEditor({
                 })
               }
             />
-            Aktifkan adaptive IRT 3PL
+            Aktifkan adaptive testing
           </label>
         </section>
         <section className="space-y-3 rounded-xl border p-4">
           <h3 className="font-bold">Komposisi dan Distribusi Soal</h3>
           <p className="text-xs text-muted-foreground">
             Rakit berdasarkan kategori dan kesulitan, atau pilih soal aktif dari
-            bank di bawah.
+            bank di bawah.{" "}
+            {b.adaptive.enabled
+              ? `Bank adaptif harus memuat minimal ${questionCount} soal.`
+              : `Pilih tepat ${questionCount} soal sesuai jumlah soal paket.`}
           </p>
           <div className="overflow-auto">
             <table className="w-full text-sm">
