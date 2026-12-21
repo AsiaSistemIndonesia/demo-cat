@@ -18,8 +18,18 @@ import { LiveClock } from "./live-clock";
 import { Button } from "./ui/button";
 import type { User } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { menuCatalog, menusForRole, landingPath } from '@/lib/menu-access';
-const icons = { dashboard: LayoutDashboard, 'bank-soal': BookOpen, 'paket-ujian': ClipboardList, 'manajemen-ujian': ClipboardList, 'analisis-hasil': Award, pengawasan: Monitor, 'user-management': UsersRound, 'participant-exams': ClipboardList, 'participant-results': Award };
+import { menuCatalog, menusForRole, landingPath } from "@/lib/menu-access";
+const icons = {
+  dashboard: LayoutDashboard,
+  "bank-soal": BookOpen,
+  "paket-ujian": ClipboardList,
+  "manajemen-ujian": ClipboardList,
+  "analisis-hasil": Award,
+  pengawasan: Monitor,
+  "user-management": UsersRound,
+  "participant-exams": ClipboardList,
+  "participant-results": Award,
+};
 export function AppShell({
   user,
   children,
@@ -30,7 +40,9 @@ export function AppShell({
   const pathname = usePathname(),
     router = useRouter();
   const allowedMenus = user.allowedMenus ?? menusForRole({}, user.role);
-  const visibleMenus = menuCatalog.filter(menu => allowedMenus.includes(menu.id));
+  const visibleMenus = menuCatalog.filter((menu) =>
+    allowedMenus.includes(menu.id),
+  );
   const home = landingPath(allowedMenus);
   const [desktopOpen, setDesktopOpen] = useState(true),
     [mobile, setMobile] = useState(false),
@@ -102,31 +114,26 @@ export function AppShell({
         aria-label={`Navigasi ${user.role}`}
         className="flex flex-col gap-1.5"
       >
-        {visibleMenus.map(
-          ({ id, href, label }) => {
-            const Icon = icons[id];
-            const active = pathname === href || pathname.startsWith(href + "/");
-            return (
-              <Link
-                key={href}
-                href={href}
-                aria-current={active ? "page" : undefined}
-                onClick={() => setMobileOpen(false)}
-                className={cn(
-                  "flex items-center gap-3 rounded-lg px-3 py-3 text-sm font-medium transition-colors hover:bg-secondary",
-                  active && "bg-primary text-white hover:bg-primary",
-                )}
-              >
-                <Icon className="size-4 shrink-0" />
-                {label}
-              </Link>
-            );
-          },
-        )}
+        {visibleMenus.map(({ id, href, label }) => {
+          const Icon = icons[id];
+          const active = pathname === href || pathname.startsWith(href + "/");
+          return (
+            <Link
+              key={href}
+              href={href}
+              aria-current={active ? "page" : undefined}
+              onClick={() => setMobileOpen(false)}
+              className={cn(
+                "flex items-center gap-3 rounded-lg px-3 py-3 text-sm font-medium transition-colors hover:bg-secondary",
+                active && "bg-primary text-white hover:bg-primary",
+              )}
+            >
+              <Icon className="size-4 shrink-0" />
+              {label}
+            </Link>
+          );
+        })}
       </nav>
-      <div className="mt-10 border-t px-3 pt-4 text-xs leading-relaxed text-muted-foreground">
-        Penyelenggaraan ujian yang terintegrasi, terukur, dan terpercaya.
-      </div>
     </>
   );
   return (
@@ -147,10 +154,7 @@ export function AppShell({
             >
               <Menu className="size-5" />
             </Button>
-            <Link
-              href={home}
-              aria-label="A-CAT Intelligence Dashboard"
-            >
+            <Link href={home} aria-label="A-CAT Intelligence Dashboard">
               <BrandLogo showSubtitle={false} />
             </Link>
           </div>

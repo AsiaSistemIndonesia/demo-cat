@@ -47,15 +47,14 @@ export function BlueprintPanel({
         </select>
         <Button onClick={() => setEdit(null)}>Buat Paket Ujian</Button>
       </div>
-      <p className="text-xs text-muted-foreground">
+      {/* <p className="text-xs text-muted-foreground">
         Paket mengatur bank soal dan metode pengujian. Jadwal, peserta, dan
         token ditetapkan melalui Manajemen Ujian.
-      </p>
+      </p> */}
       <DataTable
         heads={[
           "Kode paket",
           "Nama paket",
-          "Jenis asesmen",
           "Jumlah / target soal",
           "Durasi",
           "Status",
@@ -68,7 +67,6 @@ export function BlueprintPanel({
             <p className="font-semibold">{b.title}</p>
             <p className="text-xs text-muted-foreground">{b.level}</p>
           </div>,
-          b.assessmentType,
           b.adaptive.enabled
             ? `${b.adaptive.minQuestions}–${b.adaptive.maxQuestions} adaptif / ${b.questionIds.length} bank`
             : `${b.questionIds.length} soal`,
